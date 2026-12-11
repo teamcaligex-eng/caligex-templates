@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link rel="canonical" href="https://teamcaligex-eng.github.io/caligex-templates/blog/importing-n8n-workflows-common-errors-guide.html"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Importing n8n Workflows: Common Errors - CALIGEX</title>
+<meta name="description" content="Common errors when importing CALIGEX n8n automation templates and how to fix them: credentials, webhooks, draft mode, and what to check before activating.">
+<meta name="keywords" content="n8n workflow import, n8n automation template, webhook error, n8n credentials, CALIGEX">
+<meta property="og:title" content="Importing n8n Workflows: Common Errors - CALIGEX">
+<meta property="og:description" content="Common errors when importing CALIGEX n8n automation templates and how to fix them: credentials, webhooks, draft mode, and what to check before activating.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://teamcaligex-eng.github.io/caligex-templates/blog/importing-n8n-workflows-common-errors-guide.html">
+<meta property="og:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/n8n-home-services-invoice-billing.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/n8n-home-services-invoice-billing.png">
+<style>
+:root{--bg:#07070a;--panel:#0e0e14;--line:#1d1d27;--ink:#f2f2f5;--mute:#8f8fa3;--accent:#5b8cff;--ok:#38d39f;--warn:#ffb547}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,7,10,.94);backdrop-filter:blur(10px);z-index:20}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:19px}.brand span{color:var(--accent)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:14px;font-weight:600;padding:6px 10px;border-radius:7px}
+nav a:hover{color:var(--ink);background:#14141c;text-decoration:none}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
+h2{font-size:22px;letter-spacing:-.02em;margin:34px 0 12px;font-weight:760}
+p.lead{color:var(--mute);max-width:680px;margin:0 0 24px}
+.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ok);border:1px solid rgba(56,211,159,.3);background:rgba(56,211,159,.08);padding:5px 11px;border-radius:100px;margin-bottom:14px}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+ul{margin:10px 0 18px;padding-left:20px}
+li{margin:6px 0;color:var(--ink)}
+li b{color:var(--mute)}
+.note{border:1px solid #3a2c10;background:rgba(255,181,71,.07);color:#ffd79a;border-radius:10px;padding:13px 15px;font-size:14px;margin:16px 0}
+footer{padding:30px 0 56px;color:var(--mute);font-size:13px}
+.crumb{font-size:13px;color:var(--mute);margin:0 0 14px}
+.row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:19px;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:#04060f;font-weight:750;font-size:13.5px;padding:9px 16px;border-radius:8px;border:1px solid transparent;cursor:pointer}
+.btn:hover{filter:brightness(1.1);text-decoration:none}
+@media(max-width:640px){nav{display:none}}
+</style>
+</head><body><header><div class="wrap hd">
+  <div class="brand"><a href="../index.html" style="color:inherit">CALIGEX<span>.</span></a></div>
+  <nav>
+    <a href="../index.html">All kits</a>
+    <a href="../niches.html">By niche</a>
+  </nav>
+</div></header>
+<div class="wrap">
+  <div class="hero">
+    <p class="crumb"><a href="../index.html">All kits</a> / Guides</p>
+    <div class="pill">Guide · n8n · $20</div>
+    <h1>Importing n8n Workflows: Common Errors</h1>
+    <p class="lead">CALIGEX n8n kits are import-ready workflow JSON files: invoice generation, payment tracking, dunning schedules, finance reconciliation, and monthly rollups. This guide covers the errors that show up most often after import and how to resolve them before activating a workflow.</p>
+  </div>
+
+  <section>
+    <h2>How to import</h2>
+    <p>Open your own n8n instance, go to Workflows, and import the JSON file from the kit (via the UI import dialog or the REST API). Each kit includes several workflow files, for example invoice generation from completed jobs, payment tracking, a daily dunning schedule, weekly reconciliation, and a monthly owner rollup. After import, configure credentials and activate each workflow individually.</p>
+  </section>
+
+  <section>
+    <h2>Common errors and fixes</h2>
+    <ul>
+      <li><b>Missing credentials.</b> Every kit uses SET_IN_N8N_* placeholders (for example SET_IN_N8N_POSTGRES, SET_IN_N8N_SMTP). No real credentials are included. Replace each placeholder with your own before the workflow can run.</li>
+      <li><b>Webhook not reachable.</b> Webhook-triggered workflows need a public URL that n8n can receive. A local n8n instance behind NAT or a firewall will not receive webhook events until you expose it or use a tunnel, and even then you must verify the webhook responds.</li>
+      <li><b>Wrong HTTP method or path.</b> A workflow listening for POST on /webhook/invoice will ignore GET requests and any other path. Check the trigger node settings against the system sending events.</li>
+      <li><b>Duplicate workflow or ID conflicts.</b> Re-importing the same file can create duplicate workflows or node ID clashes. Import into a fresh workflow or delete the previous import first.</li>
+      <li><b>Workflow stays inactive.</b> Importing does not activate anything. Toggle each workflow on only after credentials are set and test data has been run through a single execution.</li>
+      <li><b>Messages send to real customers too soon.</b> CALIGEX n8n kits default client-facing messages to DRAFT mode with a human-in-the-loop gate: a person must approve before any message is sent. Do not disable that gate until you have tested with dummy data.</li>
+      <li><b>Database shape mismatches.</b> Workflows expect tables such as invoices, invoice_items, payment_events, invoice_audit, and jobs. If your Postgres schema differs, map the fields or adjust the workflow nodes.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Before you activate</h2>
+    <ol style="margin:10px 0 18px;padding-left:20px">
+      <li>Import the workflow JSON into n8n.</li>
+      <li>Set all SET_IN_N8N_* credentials in the Credentials menu.</li>
+      <li>Test with a dummy webhook payload and inspect the execution log.</li>
+      <li>Confirm client-facing messages are in DRAFT mode.</li>
+      <li>Activate one workflow at a time and monitor the first runs.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Honest limits</h2>
+    <div class="note"><b>You run your own automation.</b> CALIGEX n8n kits are templates, not a hosted service. You supply the n8n instance, the database, the SMTP credentials, and the hosting. The kits contain no real customer data, no real credentials, and no guarantees about payment collection or invoice volume.</div>
+  </section>
+
+  <section>
+    <h2>Testing before you go live</h2>
+    <p>Never activate a workflow on real customer data first. Send a dummy webhook payload, inspect the n8n execution log step by step, and confirm each node does what you expect. Check that invoices get codes, payments match references, and dunning reminders stop once an invoice is marked PAID. Only then switch from DRAFT to active, one workflow at a time.</p>
+<p>Document which webhook triggers which workflow and who approves client-facing messages. That note becomes the operating manual when someone else needs to take over the automation, and it is the part a template cannot supply.</p>
+  </section>
+
+  <div class="row">
+    <div class="price">$20</div>
+    <a class="btn" href="https://caligexmomentumlab.sell.app/product/n8n-home-services-invoice-billing-n8n-automation-template?utm_source=calgexsite&utm_medium=seo&utm_campaign=dec2026" target="_blank" rel="noopener">Buy $20</a>
+  </div>
+
+  <p style="margin-top:22px;font-size:13px;color:var(--mute)">Related kits: <a href="../p/n8n-home-services-invoice-billing.html">Home Services Invoice Billing (n8n)</a> &bull; <a href="../p/n8n-dental-clinic-invoice-billing.html">Dental Clinic Invoice Billing (n8n)</a> &bull; <a href="../p/n8n-accounting-firm-storefront.html">Accounting Firm Storefront (n8n)</a></p>
+</div>
+<footer><div class="wrap">
+  <p>CALIGEX — Niche website &amp; automation kits, finished and ready to deploy.</p>
+  <p>Questions? Reply to your delivery email. · Demo, not tax advice.</p>
+</div></footer>
+</body></html>

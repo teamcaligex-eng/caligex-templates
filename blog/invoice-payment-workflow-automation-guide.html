@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link rel="canonical" href="https://teamcaligex-eng.github.io/caligex-templates/blog/invoice-payment-workflow-automation-guide.html"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoice and Payment Workflow Automation - CALIGEX</title>
+<meta name="description" content="How CALIGEX n8n invoice and billing kits automate invoice generation, payment tracking, dunning, and reconciliation - and what you must configure yourself.">
+<meta name="keywords" content="invoice automation, payment workflow, n8n invoice template, dunning, reconciliation, CALIGEX">
+<meta property="og:title" content="Invoice and Payment Workflow Automation - CALIGEX">
+<meta property="og:description" content="How CALIGEX n8n invoice and billing kits automate invoice generation, payment tracking, dunning, and reconciliation - and what you must configure yourself.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://teamcaligex-eng.github.io/caligex-templates/blog/invoice-payment-workflow-automation-guide.html">
+<meta property="og:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/n8n-home-services-invoice-billing.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/n8n-home-services-invoice-billing.png">
+<style>
+:root{--bg:#07070a;--panel:#0e0e14;--line:#1d1d27;--ink:#f2f2f5;--mute:#8f8fa3;--accent:#5b8cff;--ok:#38d39f;--warn:#ffb547}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,7,10,.94);backdrop-filter:blur(10px);z-index:20}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:19px}.brand span{color:var(--accent)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:14px;font-weight:600;padding:6px 10px;border-radius:7px}
+nav a:hover{color:var(--ink);background:#14141c;text-decoration:none}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
+h2{font-size:22px;letter-spacing:-.02em;margin:34px 0 12px;font-weight:760}
+p.lead{color:var(--mute);max-width:680px;margin:0 0 24px}
+.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ok);border:1px solid rgba(56,211,159,.3);background:rgba(56,211,159,.08);padding:5px 11px;border-radius:100px;margin-bottom:14px}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+ul{margin:10px 0 18px;padding-left:20px}
+li{margin:6px 0;color:var(--ink)}
+li b{color:var(--mute)}
+.note{border:1px solid #3a2c10;background:rgba(255,181,71,.07);color:#ffd79a;border-radius:10px;padding:13px 15px;font-size:14px;margin:16px 0}
+footer{padding:30px 0 56px;color:var(--mute);font-size:13px}
+.crumb{font-size:13px;color:var(--mute);margin:0 0 14px}
+.row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:19px;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:#04060f;font-weight:750;font-size:13.5px;padding:9px 16px;border-radius:8px;border:1px solid transparent;cursor:pointer}
+.btn:hover{filter:brightness(1.1);text-decoration:none}
+@media(max-width:640px){nav{display:none}}
+</style>
+</head><body><header><div class="wrap hd">
+  <div class="brand"><a href="../index.html" style="color:inherit">CALIGEX<span>.</span></a></div>
+  <nav>
+    <a href="../index.html">All kits</a>
+    <a href="../niches.html">By niche</a>
+  </nav>
+</div></header>
+<div class="wrap">
+  <div class="hero">
+    <p class="crumb"><a href="../index.html">All kits</a> / Guides</p>
+    <div class="pill">Guide · n8n · $20</div>
+    <h1>Invoice and Payment Workflow Automation</h1>
+    <p class="lead">CALIGEX n8n invoice kits contain five structured workflows: invoice generation from completed jobs, payment tracking, a daily dunning schedule, weekly finance reconciliation, and a monthly owner rollup. This guide explains what each does and what you must set up before it runs.</p>
+  </div>
+
+  <section>
+    <h2>What the workflows do</h2>
+    <ul>
+      <li><b>Invoice generation.</b> Triggered by a job-completed webhook: validates line items, assigns an invoice code, marks the invoice OPEN, and emails the customer with a due date.</li>
+      <li><b>Payment tracking.</b> Triggered by a payment-received webhook: validates reference and amount, marks PAID or PARTIAL, and sends a receipt email.</li>
+      <li><b>Dunning schedule.</b> Daily sweep for overdue invoices with day 3 / 7 / 14 / 30 gates and escalating reminders, ending with a late-fee code at day 30.</li>
+      <li><b>Reconciliation.</b> Weekly check of invoices against payments, surfacing discrepancies in a report email.</li>
+      <li><b>Monthly rollup.</b> First-of-month summary: collected, outstanding, average payment days, and jobs billed, sent to the owner by email.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What you must configure</h2>
+    <ol style="margin:10px 0 18px;padding-left:20px">
+      <li>Run your own n8n instance and import each workflow JSON file.</li>
+      <li>Set all SET_IN_N8N_* credentials (Postgres, SMTP) — none are included.</li>
+      <li>Create or map the expected database tables (invoices, invoice_items, payment_events, invoice_audit, jobs).</li>
+      <li>Expose a public webhook URL so job and payment events can reach n8n.</li>
+      <li>Keep client-facing messages in DRAFT mode with human approval until you have tested with dummy data.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Honest limits</h2>
+    <div class="note"><b>No real money moves here.</b> The templates do not process payments, store real customer data, or include credentials. You run n8n, the database, and the email service. There are no guarantees about collection speed or invoice volume.</div>
+  </section>
+
+  <section>
+    <h2>Keeping the automation running</h2>
+    <p>Importing the workflows is the first step, not the last. Automation needs ongoing attention: credentials rotate, webhook URLs can change, and the underlying database schema may evolve as your business grows. Set a monthly reminder to open the n8n execution log, review failed runs, and confirm that dunning messages are still going out only after human approval. Rotate SMTP and database credentials on your own schedule, and test each workflow with a dummy payload after any change. Because CALIGEX n8n kits run on your instance, you own the uptime and the data — there is no vendor status page to check.</p>
+<p>Keep documentation for your own team: which webhook triggers which workflow, where credentials live, and who approves client-facing messages before they go live. That handoff note matters more than the template itself when someone else needs to take over the automation.</p>
+  </section>
+
+  <div class="row">
+    <div class="price">$20</div>
+    <a class="btn" href="https://caligexmomentumlab.sell.app/product/n8n-home-services-invoice-billing-n8n-automation-template?utm_source=calgexsite&utm_medium=seo&utm_campaign=dec2026" target="_blank" rel="noopener">Buy $20</a>
+  </div>
+
+  <p style="margin-top:22px;font-size:13px;color:var(--mute)">Related kits: <a href="../p/n8n-home-services-invoice-billing.html">Home Services Invoice Billing (n8n)</a> &bull; <a href="../p/n8n-dental-clinic-invoice-billing.html">Dental Clinic Invoice Billing (n8n)</a> &bull; <a href="../p/n8n-accounting-firm-invoice-billing.html">Accounting Firm Invoice Billing (n8n)</a></p>
+</div>
+<footer><div class="wrap">
+  <p>CALIGEX — Niche website &amp; automation kits, finished and ready to deploy.</p>
+  <p>Questions? Reply to your delivery email. · Demo, not tax advice.</p>
+</div></footer>
+</body></html>

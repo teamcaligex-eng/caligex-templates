@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link rel="canonical" href="https://teamcaligex-eng.github.io/caligex-templates/blog/nextjs-static-export-deployment-checklist-guide.html"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Next.js Static Export Deployment Checklist - CALIGEX</title>
+<meta name="description" content="A pre-flight checklist for deploying CALIGEX Next.js static export kits: output mode, images, environment variables, hosting, and what static export cannot do.">
+<meta name="keywords" content="Next.js static export, deployment checklist, Next.js template, static site hosting, CALIGEX">
+<meta property="og:title" content="Next.js Static Export Deployment Checklist - CALIGEX">
+<meta property="og:description" content="A pre-flight checklist for deploying CALIGEX Next.js static export kits: output mode, images, environment variables, hosting, and what static export cannot do.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://teamcaligex-eng.github.io/caligex-templates/blog/nextjs-static-export-deployment-checklist-guide.html">
+<meta property="og:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/nextjs-accounting-firm-lead-capture.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/nextjs-accounting-firm-lead-capture.png">
+<style>
+:root{--bg:#07070a;--panel:#0e0e14;--line:#1d1d27;--ink:#f2f2f5;--mute:#8f8fa3;--accent:#5b8cff;--ok:#38d39f;--warn:#ffb547}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,7,10,.94);backdrop-filter:blur(10px);z-index:20}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:19px}.brand span{color:var(--accent)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:14px;font-weight:600;padding:6px 10px;border-radius:7px}
+nav a:hover{color:var(--ink);background:#14141c;text-decoration:none}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
+h2{font-size:22px;letter-spacing:-.02em;margin:34px 0 12px;font-weight:760}
+p.lead{color:var(--mute);max-width:680px;margin:0 0 24px}
+.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ok);border:1px solid rgba(56,211,159,.3);background:rgba(56,211,159,.08);padding:5px 11px;border-radius:100px;margin-bottom:14px}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+ul{margin:10px 0 18px;padding-left:20px}
+li{margin:6px 0;color:var(--ink)}
+li b{color:var(--mute)}
+.note{border:1px solid #3a2c10;background:rgba(255,181,71,.07);color:#ffd79a;border-radius:10px;padding:13px 15px;font-size:14px;margin:16px 0}
+footer{padding:30px 0 56px;color:var(--mute);font-size:13px}
+.crumb{font-size:13px;color:var(--mute);margin:0 0 14px}
+.row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:19px;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:#04060f;font-weight:750;font-size:13.5px;padding:9px 16px;border-radius:8px;border:1px solid transparent;cursor:pointer}
+.btn:hover{filter:brightness(1.1);text-decoration:none}
+@media(max-width:640px){nav{display:none}}
+</style>
+</head><body><header><div class="wrap hd">
+  <div class="brand"><a href="../index.html" style="color:inherit">CALIGEX<span>.</span></a></div>
+  <nav>
+    <a href="../index.html">All kits</a>
+    <a href="../niches.html">By niche</a>
+  </nav>
+</div></header>
+<div class="wrap">
+  <div class="hero">
+    <p class="crumb"><a href="../index.html">All kits</a> / Guides</p>
+    <div class="pill">Guide · Next.js · $15</div>
+    <h1>Next.js Static Export Deployment Checklist</h1>
+    <p class="lead">CALIGEX Next.js kits ship as static exports: production-ready HTML files you can deploy to any static host. This checklist covers what to verify before publishing and where static export differs from a full Next.js server deployment.</p>
+  </div>
+
+  <section>
+    <h2>What static export means here</h2>
+    <p>Next.js can render pages on a server at request time, or it can pre-render them to static HTML files at build time. CALIGEX Next.js templates use the second approach: the download includes an out/ folder (or build output) of plain HTML, CSS, and JavaScript. Nothing on the page requires a Node server at runtime.</p>
+  </section>
+
+  <section>
+    <h2>Pre-flight checklist</h2>
+    <ul>
+      <li><b>Build first.</b> Run the Next.js build (next build) locally and confirm it completes without errors. Static export fails if a page uses server-only features during rendering.</li>
+      <li><b>Check the output folder.</b> After export you should have HTML files, not a server bundle. Spot-check out/ or the configured export directory for index.html and asset files.</li>
+      <li><b>Images.</b> Use the Next.js Image component with unoptimized or set loader for static hosting; optimized images require an image service or server at runtime.</li>
+      <li><b>No API routes.</b> API route handlers do not run on static hosts. Contact forms and booking actions must call your own backend endpoints, not /api routes inside the kit.</li>
+      <li><b>Environment variables.</b> Values baked in at build time are fixed after export. Secrets never belong in the client bundle; use placeholder-free config at deploy time.</li>
+      <li><b>Links and paths.</b> Relative links resolve against the served URL. Test the deployed site from a subdirectory if your host serves it that way.</li>
+      <li><b>Trailing slashes.</b> Decide whether URLs end in / and keep internal links consistent so canonical tags and sitemap entries match.</li>
+      <li><b>Test locally.</b> Serve the exported folder with any static file server (npx serve, Python http.server, or similar) and click through every page before changing DNS.</li>
+      <li><b>Deploy the folder.</b> Upload the export output to Vercel, Cloudflare Pages, GitHub Pages, Netlify Drop, or an object bucket. No install and no server process runs after deploy.</li>
+      <li><b>Custom domain and DNS.</b> Point your domain at the host, then verify HTTPS, www vs non-www canonical preference, and the sitemap URL in robots.txt.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Honest limits</h2>
+    <div class="note"><b>Static export is not a server.</b> There is no server-side rendering, no incremental regeneration, and no API route handling after deploy. Anything dynamic (auth, user uploads, real-time data) needs your own backend or a third-party service. The kit itself contains no real credentials, no testimonials, and no revenue promises.</div>
+  </section>
+
+  <section>
+    <h2>What to verify after deploy</h2>
+    <p>After you upload the exported folder, open the live site and click through every page. Confirm that internal links resolve, images load, and the canonical URL matches the address bar. Test on a phone as well as a desktop, because static export output must work on all screen sizes without JavaScript navigation quirks.</p>
+<p>Set a reminder to re-export and redeploy whenever you change content, because static export bakes pages at build time. There is no live edit in the dashboard: you change source, rebuild, export, and upload again. That is the tradeoff for speed and simplicity.</p>
+  </section>
+
+  <div class="row">
+    <div class="price">$15</div>
+    <a class="btn" href="https://caligexmomentumlab.sell.app/product/nextjs-accounting-firm-lead-capture-website-template-nextjs?utm_source=calgexsite&utm_medium=seo&utm_campaign=dec2026" target="_blank" rel="noopener">Buy $15</a>
+  </div>
+
+  <p style="margin-top:22px;font-size:13px;color:var(--mute)">Related kits: <a href="../p/nextjs-accounting-firm-lead-capture.html">Accounting Firm Lead Capture (Next.js)</a> &bull; <a href="../p/nextjs-home-services-invoice-billing.html">Home Services Invoice Billing (Next.js)</a> &bull; <a href="../p/nextjs-marketing-agency-client-portal.html">Marketing Agency Client Portal (Next.js)</a></p>
+</div>
+<footer><div class="wrap">
+  <p>CALIGEX — Niche website &amp; automation kits, finished and ready to deploy.</p>
+  <p>Questions? Reply to your delivery email. · Demo, not tax advice.</p>
+</div></footer>
+</body></html>

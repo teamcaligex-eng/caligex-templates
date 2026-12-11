@@ -1,0 +1,182 @@
+{
+  "lead capture": {
+    "slug": "lead-capture",
+    "definition": "A lead capture page collects visitor inquiries through a form (name, email, details) so a business can follow up. CALIGEX lead capture kits include a working frontend form; you must connect it to your own CRM or email backend to receive real leads."
+  },
+  "static HTML": {
+    "slug": "static-html",
+    "definition": "A static HTML site is built from plain HTML and CSS files with no server or build step. You upload the folder to any static host and it runs; there is no database, no user accounts, and no server-side code."
+  },
+  "static export": {
+    "slug": "static-export",
+    "definition": "A static export is a Next.js site pre-rendered to plain HTML files at build time. It behaves like a static HTML site on any host while keeping the Next.js component structure in the source."
+  },
+  "Next.js": {
+    "slug": "nextjs",
+    "definition": "Next.js is a React framework for building websites. CALIGEX Next.js kits ship as static exports: production-ready HTML files you can deploy to Vercel, Cloudflare Pages, GitHub Pages, or similar static hosts."
+  },
+  "n8n": {
+    "slug": "n8n",
+    "definition": "n8n is a workflow automation tool. CALIGEX n8n kits are import-ready workflow JSON files that connect apps (webhooks, email, Postgres) and run on your own n8n instance; you supply credentials and hosting."
+  },
+  "workflow": {
+    "slug": "workflow",
+    "definition": "A workflow is an ordered sequence of steps that automates a repeated task, such as generating an invoice when a job is marked complete and sending a reminder when it is overdue."
+  },
+  "webhook": {
+    "slug": "webhook",
+    "definition": "A webhook is an HTTP endpoint that receives data from another app when an event happens (for example, a completed job). n8n workflows often start from webhooks and require a public URL and valid credentials."
+  },
+  "CRM": {
+    "slug": "crm",
+    "definition": "A CRM (customer relationship management) system stores contact and lead records. Template forms do not write to a CRM by default; you wire the form submit handler to your CRM endpoint or intake backend."
+  },
+  "appointment booking": {
+    "slug": "appointment-booking",
+    "definition": "Appointment booking lets visitors select a time slot and submit a booking request. CALIGEX booking templates are frontend demos: they capture the request, but you connect calendar, confirmation, and reminder logic yourself."
+  },
+  "storefront": {
+    "slug": "storefront",
+    "definition": "A storefront template lists products or services and takes orders online. CALIGEX storefronts are static HTML/Next.js frontends; payments and fulfillment must be connected to your own store or payment processor."
+  },
+  "canonical URL": {
+    "slug": "canonical-url",
+    "definition": "A canonical URL tells search engines which version of a page is the preferred one, preventing duplicate content issues. CALIGEX product pages self-reference their canonical URL in the head."
+  },
+  "meta description": {
+    "slug": "meta-description",
+    "definition": "A meta description is a short page summary in the HTML head that may appear in search results. It does not affect rankings directly but influences clicks; CALIGEX pages keep them under about 155 characters."
+  },
+  "UTM": {
+    "slug": "utm",
+    "definition": "A UTM tag is a query parameter (utm_source, utm_medium, utm_campaign) added to outbound links to track traffic in analytics. Every CALIGEX buy link uses utm_source=calgexsite&utm_medium=seo&utm_campaign=dec2026."
+  },
+  "SERP": {
+    "slug": "serp",
+    "definition": "SERP means search engine results page, the page shown after a search query. Ranking well depends on relevant content, page speed, and links; templates alone do not guarantee placement."
+  },
+  "slug": {
+    "slug": "slug",
+    "definition": "A slug is the URL-friendly part of a page address, such as static-accounting-firm-lead-capture. CALIGEX product URLs use /p/<slug>.html."
+  },
+  "archetype": {
+    "slug": "archetype",
+    "definition": "An archetype is the kind of kit: lead capture, appointment booking, storefront, blog CMS, client portal, invoice billing, directory listing, AI chat assistant, waitlist referral, or client dashboard."
+  },
+  "niche": {
+    "slug": "niche",
+    "definition": "A niche is the industry the template is written for, such as dental clinic, accounting firm, or restaurant cafe. CALIGEX covers 30 niches."
+  },
+  "single end product": {
+    "slug": "single-end-product",
+    "definition": "The CALIGEX license is commercial and covers a single end product: one website or automation for one client or business. Reselling the template as-is is not permitted."
+  },
+  "license": {
+    "slug": "license",
+    "definition": "The license file included in each kit defines how you may use the template. CALIGEX kits use an MIT-style commercial license; read the LICENSE file in each download."
+  },
+  "hosting": {
+    "slug": "hosting",
+    "definition": "Hosting is where your site's files live and are served to visitors. Static kits work with any static host; n8n kits require you to run your own n8n instance."
+  },
+  "DNS": {
+    "slug": "dns",
+    "definition": "DNS maps your domain name to the host serving your site. You configure DNS at your domain registrar after choosing a host; the template itself does not handle DNS."
+  },
+  "robots.txt": {
+    "slug": "robots-txt",
+    "definition": "robots.txt tells search engine crawlers which parts of a site they may visit. CALIGEX stores include a robots.txt at the root of the storefront."
+  },
+  "sitemap.xml": {
+    "slug": "sitemap-xml",
+    "definition": "A sitemap lists all pages on a site so search engines can find them. CALIGEX publishes a sitemap.xml covering product pages and niche hubs."
+  },
+  "og:image": {
+    "slug": "og-image",
+    "definition": "og:image is the image shown when a page is shared on social media. CALIGEX product pages point to an absolute product-covers/<slug>.png URL."
+  },
+  "breadcrumb": {
+    "slug": "breadcrumb",
+    "definition": "A breadcrumb is a small navigation trail showing where a page sits in the site (All kits > Niche > Product). It helps visitors and search engines understand site structure."
+  },
+  "CTA": {
+    "slug": "cta",
+    "definition": "CTA means call to action: a button or link that asks the visitor to do something, such as Buy $10 or Start intake. Every CALIGEX product page has one primary CTA."
+  },
+  "intake form": {
+    "slug": "intake-form",
+    "definition": "An intake form collects structured client information before work begins. CALIGEX intake forms are client-side demos: nothing is sent anywhere until you wire a submit endpoint."
+  },
+  "localStorage": {
+    "slug": "localstorage",
+    "definition": "localStorage saves small amounts of data in the visitor's browser. CALIGEX demos use it to persist confirmation states; it is not a real database and clears when site data is cleared."
+  },
+  "client-side": {
+    "slug": "client-side",
+    "definition": "Client-side code runs in the visitor's browser. Form validation, theme toggles, and QR rendering in CALIGEX demos are client-side; they work without a server but cannot store data securely."
+  },
+  "server-side": {
+    "slug": "server-side",
+    "definition": "Server-side code runs on a server or automation platform. Real lead delivery, payment processing, and n8n workflow execution are server-side and require your own accounts and credentials."
+  },
+  "dunning": {
+    "slug": "dunning",
+    "definition": "Dunning is the process of reminding customers about overdue invoices (commonly day 3, 7, 14, and 30 gates). n8n invoice kits include a daily dunning sweep that runs in draft mode until you approve it."
+  },
+  "reconciliation": {
+    "slug": "reconciliation",
+    "definition": "Reconciliation matches payments received against invoices issued, surfacing discrepancies. CALIGEX n8n finance kits include a weekly reconciliation report sent by email."
+  },
+  "human-in-the-loop": {
+    "slug": "human-in-the-loop",
+    "definition": "Human-in-the-loop means a person must approve an action before it happens. n8n kits default client-facing messages to DRAFT so nothing is sent to a real customer without approval."
+  },
+  "placeholder credentials": {
+    "slug": "placeholder-credentials",
+    "definition": "Placeholder credentials are dummy values such as SET_IN_N8N_POSTGRES that you replace with real keys before activating a workflow. No real credentials are included in any kit."
+  },
+  "checkout": {
+    "slug": "checkout",
+    "definition": "Checkout is the payment step on a storefront. CALIGEX storefronts show the buy flow as a template pattern; connecting real payments requires your own processor account and integration."
+  },
+  "delivery": {
+    "slug": "delivery",
+    "definition": "Delivery is the zip download containing source, README, and LICENSE. CALIGEX kits are delivered as downloads, not hosted websites; you deploy them yourself."
+  },
+  "client portal": {
+    "slug": "client-portal",
+    "definition": "A client portal lets clients log in, upload files, and message a team. CALIGEX portal templates are frontend skeletons; real authentication and file storage require your own backend."
+  },
+  "blog CMS": {
+    "slug": "blog-cms",
+    "definition": "A blog CMS template lets a business publish articles without a developer. Static versions ship with pre-written posts; adding new posts requires editing HTML or connecting a headless CMS."
+  },
+  "invoice billing": {
+    "slug": "invoice-billing",
+    "definition": "Invoice billing creates invoices, tracks payments, and sends reminders. CALIGEX invoice kits are frontend or n8n workflow templates; they do not process real payments without your configuration."
+  },
+  "directory listing": {
+    "slug": "directory-listing",
+    "definition": "A directory listing displays a categorized set of businesses or resources with filters and detail pages. It is a static frontend; you maintain the listing data yourself."
+  },
+  "AI chat assistant": {
+    "slug": "ai-chat-assistant",
+    "definition": "An AI chat assistant answers visitor questions on a site. CALIGEX chat kits are static demos with canned replies; connecting a real AI model requires your own API key and backend."
+  },
+  "waitlist referral": {
+    "slug": "waitlist-referral",
+    "definition": "A waitlist referral page collects signups for a upcoming launch and rewards referrals. It is a frontend template; you connect the waitlist database and referral tracking yourself."
+  },
+  "client dashboard": {
+    "slug": "client-dashboard",
+    "definition": "A client dashboard shows account data and activity in a logged-in view. CALIGEX dashboard templates are static skeletons; live data requires your own API and authentication."
+  },
+  "conversion": {
+    "slug": "conversion",
+    "definition": "Conversion is when a visitor completes a goal, such as submitting a lead form or buying a kit. Template copy and layout affect conversion, but results depend on traffic and offer quality."
+  },
+  "above the fold": {
+    "slug": "above-the-fold",
+    "definition": "Above the fold is the part of a page visible without scrolling. CALIGEX product pages put the H1, short description, price, and buy button in the top viewport."
+  }
+}

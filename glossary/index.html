@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link rel="canonical" href="https://teamcaligex-eng.github.io/caligex-templates/glossary/index.html"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CALIGEX Glossary: Website and Automation Terms Buyers Use</title>
+<meta name="description" content="Plain-language definitions of the terms CALIGEX buyers use: lead capture, static export, webhook, n8n workflow, CRM, appointment booking, storefront, UTM, SERP, and more.">
+<meta name="keywords" content="glossary, lead capture, static export, webhook, n8n, CRM, UTM, SERP, website template, automation kit">
+<meta property="og:title" content="CALIGEX Glossary: Website and Automation Terms Buyers Use">
+<meta property="og:description" content="Plain-language definitions of the terms CALIGEX buyers use: lead capture, static export, webhook, n8n workflow, CRM, appointment booking, storefront, UTM, SERP, and more.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://teamcaligex-eng.github.io/caligex-templates/glossary/index.html">
+<meta property="og:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/static-accounting-firm-lead-capture.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/static-accounting-firm-lead-capture.png">
+<style>
+:root{--bg:#07070a;--panel:#0e0e14;--line:#1d1d27;--ink:#f2f2f5;--mute:#8f8fa3;--accent:#5b8cff;--ok:#38d39f;--warn:#ffb547}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,7,10,.94);backdrop-filter:blur(10px);z-index:20}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:19px}.brand span{color:var(--accent)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:14px;font-weight:600;padding:6px 10px;border-radius:7px}
+nav a:hover{color:var(--ink);background:#14141c;text-decoration:none}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
+h2{font-size:22px;letter-spacing:-.02em;margin:34px 0 12px;font-weight:760}
+p.lead{color:var(--mute);max-width:680px;margin:0 0 24px}
+.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ok);border:1px solid rgba(56,211,159,.3);background:rgba(56,211,159,.08);padding:5px 11px;border-radius:100px;margin-bottom:14px}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:18px;display:flex;flex-direction:column;transition:border-color .16s,transform .16s}
+.card:hover{border-color:#2c2c3d;transform:translateY(-2px)}
+.card h3{margin:0 0 6px;font-size:16px;line-height:1.3;letter-spacing:-.01em}
+.card .tag{color:var(--mute);font-size:13.5px;margin:0 0 12px}
+.row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:19px;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:#04060f;font-weight:750;font-size:13.5px;padding:9px 16px;border-radius:8px;border:1px solid transparent;cursor:pointer}
+.btn:hover{filter:brightness(1.1);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.chip{font-size:12.5px;font-weight:650;color:var(--mute);border:1px solid var(--line);border-radius:100px;padding:5px 12px}
+.chip.on{color:#04060f;background:var(--accent);border-color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.note{border:1px solid #3a2c10;background:rgba(255,181,71,.07);color:#ffd79a;border-radius:10px;padding:13px 15px;font-size:14px;margin:16px 0}
+footer{padding:30px 0 56px;color:var(--mute);font-size:13px}
+.crumb{font-size:13px;color:var(--mute);margin:0 0 14px}
+dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px 24px}
+dt{font-weight:760;color:var(--ink);font-size:15px;margin:0 0 2px}
+dd{margin:0 0 14px 0;color:var(--mute);font-size:14.5px}
+dd a{color:var(--accent);font-weight:700}
+.related{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.related a{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:100px;padding:5px 12px}
+.related a:hover{color:var(--ink);border-color:#2c2c3d;text-decoration:none}
+@media(max-width:640px){nav{display:none}}
+</style>
+</head><body><header><div class="wrap hd">
+  <div class="brand"><a href="../index.html" style="color:inherit">CALIGEX<span>.</span></a></div>
+  <nav>
+    <a href="../index.html">All kits</a>
+    <a href="../niches.html">By niche</a>
+  </nav>
+</div></header>
+<div class="wrap">
+  <div class="hero">
+    <p class="crumb"><a href="../index.html">All kits</a> / Glossary</p>
+    <div class="pill">Reference · Plain language</div>
+    <h1>CALIGEX Glossary: Terms Buyers Use</h1>
+    <p class="lead">Short, plain-language definitions of the terms that come up when choosing and deploying a CALIGEX website or automation kit. Each definition is factual and keeps to what the templates actually contain.</p>
+  </div>
+
+  <section>
+    <h2>Glossary</h2>
+    <dl>
+      <dt id="lead-capture">Lead capture</dt>
+      <dd>A lead capture page collects visitor inquiries through a form (name, email, details) so a business can follow up. CALIGEX lead capture kits include a working frontend form; you connect it to your own CRM or email backend to receive real leads. <a href="../p/static-accounting-firm-lead-capture.html">See lead capture kit &rarr;</a></dd>
+
+      <dt id="static-html">Static HTML</dt>
+      <dd>A static HTML site is built from plain HTML and CSS files with no server or build step. You upload the folder to any static host and it runs; there is no database, no user accounts, and no server-side code. <a href="../p/static-accounting-firm-lead-capture.html">See static HTML kit &rarr;</a></dd>
+
+      <dt id="static-export">Static export</dt>
+      <dd>A static export is a Next.js site pre-rendered to plain HTML files at build time. It behaves like a static HTML site on any host while keeping the Next.js component structure in the source. <a href="../p/nextjs-marketing-agency-blog-cms.html">See Next.js kit &rarr;</a></dd>
+
+      <dt id="nextjs">Next.js</dt>
+      <dd>Next.js is a React framework for building websites. CALIGEX Next.js kits ship as static exports: production-ready HTML files you can deploy to Vercel, Cloudflare Pages, GitHub Pages, or similar static hosts.</dd>
+
+      <dt id="n8n">n8n</dt>
+      <dd>n8n is a workflow automation tool. CALIGEX n8n kits are import-ready workflow JSON files that connect apps (webhooks, email, Postgres) and run on your own n8n instance; you supply credentials and hosting. <a href="../p/n8n-home-services-invoice-billing.html">See n8n kit &rarr;</a></dd>
+
+      <dt id="workflow">Workflow</dt>
+      <dd>A workflow is an ordered sequence of steps that automates a repeated task, such as generating an invoice when a job is marked complete and sending a reminder when it is overdue.</dd>
+
+      <dt id="webhook">Webhook</dt>
+      <dd>A webhook is an HTTP endpoint that receives data from another app when an event happens, such as a completed job. n8n workflows often start from webhooks and require a public URL and valid credentials.</dd>
+
+      <dt id="crm">CRM</dt>
+      <dd>A CRM (customer relationship management) system stores contact and lead records. Template forms do not write to a CRM by default; you wire the form submit handler to your CRM endpoint or intake backend.</dd>
+
+      <dt id="appointment-booking">Appointment booking</dt>
+      <dd>Appointment booking lets visitors select a time slot and submit a booking request. CALIGEX booking templates are frontend demos: they capture the request, but you connect calendar, confirmation, and reminder logic yourself. <a href="../p/static-dental-clinic-appointment-booking.html">See booking kit &rarr;</a></dd>
+
+      <dt id="storefront">Storefront</dt>
+      <dd>A storefront template lists products or services and takes orders online. CALIGEX storefronts are static HTML or Next.js frontends; payments and fulfillment must be connected to your own store or payment processor. <a href="../p/static-restaurant-cafe-storefront.html">See storefront kit &rarr;</a></dd>
+
+      <dt id="canonical-url">Canonical URL</dt>
+      <dd>A canonical URL tells search engines which version of a page is the preferred one, preventing duplicate content issues. CALIGEX product pages self-reference their canonical URL in the head.</dd>
+
+      <dt id="meta-description">Meta description</dt>
+      <dd>A meta description is a short page summary in the HTML head that may appear in search results. It does not affect rankings directly but influences clicks; CALIGEX pages keep them under about 155 characters.</dd>
+
+      <dt id="utm">UTM</dt>
+      <dd>A UTM tag is a query parameter (utm_source, utm_medium, utm_campaign) added to outbound links to track traffic in analytics. Every CALIGEX buy link uses utm_source=calgexsite&amp;utm_medium=seo&amp;utm_campaign=dec2026.</dd>
+
+      <dt id="serp">SERP</dt>
+      <dd>SERP means search engine results page, the page shown after a search query. Ranking well depends on relevant content, page speed, and links; templates alone do not guarantee placement.</dd>
+
+      <dt id="slug">Slug</dt>
+      <dd>A slug is the URL-friendly part of a page address, such as static-accounting-firm-lead-capture. CALIGEX product URLs use /p/&lt;slug&gt;.html.</dd>
+
+      <dt id="archetype">Archetype</dt>
+      <dd>An archetype is the kind of kit: lead capture, appointment booking, storefront, blog CMS, client portal, invoice billing, directory listing, AI chat assistant, waitlist referral, or client dashboard.</dd>
+
+      <dt id="niche">Niche</dt>
+      <dd>A niche is the industry the template is written for, such as dental clinic, accounting firm, or restaurant cafe. CALIGEX covers 30 niches.</dd>
+
+      <dt id="single-end-product">Single end product</dt>
+      <dd>The CALIGEX license is commercial and covers a single end product: one website or automation for one client or business. Reselling the template as-is is not permitted.</dd>
+
+      <dt id="license">License</dt>
+      <dd>The license file included in each kit defines how you may use the template. CALIGEX kits use an MIT-style commercial license; read the LICENSE file in each download.</dd>
+
+      <dt id="hosting">Hosting</dt>
+      <dd>Hosting is where your site's files live and are served to visitors. Static kits work with any static host; n8n kits require you to run your own n8n instance.</dd>
+
+      <dt id="dns">DNS</dt>
+      <dd>DNS maps your domain name to the host serving your site. You configure DNS at your domain registrar after choosing a host; the template itself does not handle DNS.</dd>
+
+      <dt id="robots-txt">robots.txt</dt>
+      <dd>robots.txt tells search engine crawlers which parts of a site they may visit. CALIGEX stores include a robots.txt at the root of the storefront.</dd>
+
+      <dt id="sitemap-xml">sitemap.xml</dt>
+      <dd>A sitemap lists all pages on a site so search engines can find them. CALIGEX publishes a sitemap.xml covering product pages and niche hubs.</dd>
+
+      <dt id="og-image">og:image</dt>
+      <dd>og:image is the image shown when a page is shared on social media. CALIGEX product pages point to an absolute product-covers/&lt;slug&gt;.png URL.</dd>
+
+      <dt id="breadcrumb">Breadcrumb</dt>
+      <dd>A breadcrumb is a small navigation trail showing where a page sits in the site (All kits &gt; Niche &gt; Product). It helps visitors and search engines understand site structure.</dd>
+
+      <dt id="cta">CTA</dt>
+      <dd>CTA means call to action: a button or link that asks the visitor to do something, such as Buy $10 or Start intake. Every CALIGEX product page has one primary CTA.</dd>
+
+      <dt id="intake-form">Intake form</dt>
+      <dd>An intake form collects structured client information before work begins. CALIGEX intake forms are client-side demos: nothing is sent anywhere until you wire a submit endpoint.</dd>
+
+      <dt id="localstorage">localStorage</dt>
+      <dd>localStorage saves small amounts of data in the visitor's browser. CALIGEX demos use it to persist confirmation states; it is not a real database and clears when site data is cleared.</dd>
+
+      <dt id="client-side">Client-side</dt>
+      <dd>Client-side code runs in the visitor's browser. Form validation, theme toggles, and QR rendering in CALIGEX demos are client-side; they work without a server but cannot store data securely.</dd>
+
+      <dt id="server-side">Server-side</dt>
+      <dd>Server-side code runs on a server or automation platform. Real lead delivery, payment processing, and n8n workflow execution are server-side and require your own accounts and credentials.</dd>
+
+      <dt id="dunning">Dunning</dt>
+      <dd>Dunning is the process of reminding customers about overdue invoices (commonly day 3, 7, 14, and 30 gates). n8n invoice kits include a daily dunning sweep that runs in draft mode until you approve it. <a href="../p/n8n-home-services-invoice-billing.html">See n8n invoice kit &rarr;</a></dd>
+
+      <dt id="reconciliation">Reconciliation</dt>
+      <dd>Reconciliation matches payments received against invoices issued, surfacing discrepancies. CALIGEX n8n finance kits include a weekly reconciliation report sent by email.</dd>
+
+      <dt id="human-in-the-loop">Human-in-the-loop</dt>
+      <dd>Human-in-the-loop means a person must approve an action before it happens. n8n kits default client-facing messages to DRAFT so nothing is sent to a real customer without approval.</dd>
+
+      <dt id="placeholder-credentials">Placeholder credentials</dt>
+      <dd>Placeholder credentials are dummy values such as SET_IN_N8N_POSTGRES that you replace with real keys before activating a workflow. No real credentials are included in any kit.</dd>
+
+      <dt id="checkout">Checkout</dt>
+      <dd>Checkout is the payment step on a storefront. CALIGEX storefronts show the buy flow as a template pattern; connecting real payments requires your own processor account and integration.</dd>
+
+      <dt id="delivery">Delivery</dt>
+      <dd>Delivery is the zip download containing source, README, and LICENSE. CALIGEX kits are delivered as downloads, not hosted websites; you deploy them yourself.</dd>
+
+      <dt id="client-portal">Client portal</dt>
+      <dd>A client portal lets clients log in, upload files, and message a team. CALIGEX portal templates are frontend skeletons; real authentication and file storage require your own backend.</dd>
+
+      <dt id="blog-cms">Blog CMS</dt>
+      <dd>A blog CMS template lets a business publish articles without a developer. Static versions ship with pre-written posts; adding new posts requires editing HTML or connecting a headless CMS.</dd>
+
+      <dt id="invoice-billing">Invoice billing</dt>
+      <dd>Invoice billing creates invoices, tracks payments, and sends reminders. CALIGEX invoice kits are frontend or n8n workflow templates; they do not process real payments without your configuration.</dd>
+
+      <dt id="directory-listing">Directory listing</dt>
+      <dd>A directory listing displays a categorized set of businesses or resources with filters and detail pages. It is a static frontend; you maintain the listing data yourself.</dd>
+
+      <dt id="ai-chat-assistant">AI chat assistant</dt>
+      <dd>An AI chat assistant answers visitor questions on a site. CALIGEX chat kits are static demos with canned replies; connecting a real AI model requires your own API key and backend.</dd>
+
+      <dt id="waitlist-referral">Waitlist referral</dt>
+      <dd>A waitlist referral page collects signups for an upcoming launch and rewards referrals. It is a frontend template; you connect the waitlist database and referral tracking yourself.</dd>
+
+      <dt id="client-dashboard">Client dashboard</dt>
+      <dd>A client dashboard shows account data and activity in a logged-in view. CALIGEX dashboard templates are static skeletons; live data requires your own API and authentication.</dd>
+
+      <dt id="conversion">Conversion</dt>
+      <dd>Conversion is when a visitor completes a goal, such as submitting a lead form or buying a kit. Template copy and layout affect conversion, but results depend on traffic and offer quality.</dd>
+
+      <dt id="above-the-fold">Above the fold</dt>
+      <dd>Above the fold is the part of a page visible without scrolling. CALIGEX product pages put the H1, short description, price, and buy button in the top viewport.</dd>
+    </dl>
+    <p class="related"><strong>Related kits:</strong> <a href="../p/static-accounting-firm-lead-capture.html">Accounting Firm Lead Capture (static)</a> <a href="../p/static-dental-clinic-appointment-booking.html">Dental Clinic Appointment Booking (static)</a> <a href="../p/n8n-home-services-invoice-billing.html">Home Services Invoice Billing (n8n)</a> <a href="../p/nextjs-marketing-agency-blog-cms.html">Marketing Agency Blog CMS (Next.js)</a> <a href="../p/static-restaurant-cafe-storefront.html">Restaurant Cafe Storefront (static)</a></p>
+  </section>
+
+  <section>
+    <h2>Honest limits</h2>
+    <div class="note"><b>Definitions, not promises.</b> This glossary explains terms as CALIGEX uses them. It describes what the templates contain; it does not promise rankings, revenue, or lead volume. Features marked as demo or frontend-only require your own backend, credentials, and hosting before they work in production.</div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <p>CALIGEX — Niche website &amp; automation kits, finished and ready to deploy.</p>
+  <p>Questions? Reply to your delivery email. · Demo, not tax advice.</p>
+</div></footer>
+</body></html>

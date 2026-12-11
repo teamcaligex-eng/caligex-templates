@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link rel="canonical" href="https://teamcaligex-eng.github.io/caligex-templates/blog/how-to-launch-a-lead-capture-site-in-a-day-guide.html"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Launch a Lead-Capture Site in a Day - CALIGEX</title>
+<meta name="description" content="A practical guide to launching a static lead-capture website in a day: what to change, where to deploy, and the honest limits of a demo intake form.">
+<meta name="keywords" content="lead capture template, static HTML website, launch website in a day, contact form, CALIGEX">
+<meta property="og:title" content="How to Launch a Lead-Capture Site in a Day - CALIGEX">
+<meta property="og:description" content="A practical guide to launching a static lead-capture website in a day: what to change, where to deploy, and the honest limits of a demo intake form.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://teamcaligex-eng.github.io/caligex-templates/blog/how-to-launch-a-lead-capture-site-in-a-day-guide.html">
+<meta property="og:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/static-accounting-firm-lead-capture.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://teamcaligex-eng.github.io/caligex-templates/product-covers/static-accounting-firm-lead-capture.png">
+<style>
+:root{--bg:#07070a;--panel:#0e0e14;--line:#1d1d27;--ink:#f2f2f5;--mute:#8f8fa3;--accent:#5b8cff;--ok:#38d39f;--warn:#ffb547}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,7,10,.94);backdrop-filter:blur(10px);z-index:20}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:19px}.brand span{color:var(--accent)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--mute);font-size:14px;font-weight:600;padding:6px 10px;border-radius:7px}
+nav a:hover{color:var(--ink);background:#14141c;text-decoration:none}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
+h2{font-size:22px;letter-spacing:-.02em;margin:34px 0 12px;font-weight:760}
+p.lead{color:var(--mute);max-width:680px;margin:0 0 24px}
+.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ok);border:1px solid rgba(56,211,159,.3);background:rgba(56,211,159,.08);padding:5px 11px;border-radius:100px;margin-bottom:14px}
+.hero{padding:48px 0 32px;border-bottom:1px solid var(--line)}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+ul{margin:10px 0 18px;padding-left:20px}
+li{margin:6px 0;color:var(--ink)}
+li b{color:var(--mute)}
+.note{border:1px solid #3a2c10;background:rgba(255,181,71,.07);color:#ffd79a;border-radius:10px;padding:13px 15px;font-size:14px;margin:16px 0}
+footer{padding:30px 0 56px;color:var(--mute);font-size:13px}
+.crumb{font-size:13px;color:var(--mute);margin:0 0 14px}
+.row{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:19px;font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:#04060f;font-weight:750;font-size:13.5px;padding:9px 16px;border-radius:8px;border:1px solid transparent;cursor:pointer}
+.btn:hover{filter:brightness(1.1);text-decoration:none}
+@media(max-width:640px){nav{display:none}}
+</style>
+</head><body><header><div class="wrap hd">
+  <div class="brand"><a href="../index.html" style="color:inherit">CALIGEX<span>.</span></a></div>
+  <nav>
+    <a href="../index.html">All kits</a>
+    <a href="../niches.html">By niche</a>
+  </nav>
+</div></header>
+<div class="wrap">
+  <div class="hero">
+    <p class="crumb"><a href="../index.html">All kits</a> / Guides</p>
+    <div class="pill">Guide · Static HTML · $10</div>
+    <h1>How to Launch a Lead-Capture Site in a Day</h1>
+    <p class="lead">A lead-capture site does one thing: it collects visitor inquiries through a form so you can follow up. This guide walks through launching a static HTML lead-capture kit the same day you buy it, what to edit, where to host it, and where demo kits stop and real work begins.</p>
+  </div>
+
+  <section>
+    <h2>What a lead-capture kit contains</h2>
+    <p>A CALIGEX static lead-capture kit is a single-page website: plain HTML, CSS, and JavaScript with no build step, no install, and no server. You unzip it, open index.html in a browser to review it, then upload the folder to any static host (Vercel, Cloudflare Pages, GitHub Pages, Netlify Drop, or an object bucket).</p>
+    <p>The kit ships with real placeholder copy and sections: a service grid, a 3-step intake form (contact, business profile, needs and timeline), fictional partner bios, sample testimonials, an FAQ accordion, and footer disclaimers. All service lines, names, phone numbers (555-01xx range), and emails (.example domain) are fictional demo data labeled on the page.</p>
+  </section>
+
+  <section>
+    <h2>What to change before publishing</h2>
+    <ul>
+      <li><b>Copy.</b> Replace the firm name, service lines, partner bios, and FAQ answers with your own. The intake form fields build from data arrays at the top of app.js, so you edit the data, not the markup.</li>
+      <li><b>Form endpoint.</b> The demo form sends nothing: on submit it generates a fictional matter number and stores the request in browser memory (localStorage) only. To capture real leads, point the submit handler at your CRM or intake backend. That is one function and one endpoint; everything else on the page is ready.</li>
+      <li><b>Brand.</b> Colors, radius, and accent live in styles.css custom properties. The demo label ("DEMO — no data is sent") should be removed or reworded once the form is connected to a real endpoint.</li>
+      <li><b>Disclaimers.</b> If your niche is regulated (accounting, law, health), review the final copy with a competent source before publishing. The template is not tax, legal, or financial advice, and submitting a demo form creates no professional relationship.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Deploy steps</h2>
+    <ol style="margin:10px 0 18px;padding-left:20px">
+      <li>Download the kit zip after purchase and extract it.</li>
+      <li>Edit app.js data arrays and index.html copy with your real content.</li>
+      <li>Open index.html locally to check the form flow and confirmation screen.</li>
+      <li>Upload the whole folder to a static host. No build command, no install, no database.</li>
+      <li>Set your custom domain and DNS at your registrar, then test the live form.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Honest limits</h2>
+    <div class="note"><b>This is a starting build, not a finished business.</b> The intake is client-side only: no backend, no lead storage, no server-side validation, and the request disappears if the visitor clears site data. The kit includes no real testimonials, no revenue claims, and no guarantees about lead volume. You supply your own hosting, domain, and third-party accounts.</div>
+  </section>
+
+  <section>
+    <h2>What to expect after launch</h2>
+    <p>The day after launch, check that submissions are reaching your chosen endpoint and that the confirmation screen shows. Bookmark the live URL and open it once a week for the first month to catch broken links, missing images, or a form that stopped submitting after a host change. Static sites do not update themselves, so set a quarterly reminder to refresh hours, prices, and any seasonal offers.</p>
+<p>Keep a short list of what to change as the business grows: new services, new team members, new service areas. Each change is an edit to the data arrays in app.js or the copy in index.html, then re-upload the folder. No rebuild, no install, no database migration.</p>
+  </section>
+
+  <div class="row">
+    <div class="price">$10</div>
+    <a class="btn" href="https://caligexmomentumlab.sell.app/product/accounting-firm-lead-capture-website-template-html?utm_source=calgexsite&utm_medium=seo&utm_campaign=dec2026" target="_blank" rel="noopener">Buy $10</a>
+  </div>
+
+  <p style="margin-top:22px;font-size:13px;color:var(--mute)">Related kits: <a href="../p/static-accounting-firm-lead-capture.html">Accounting Firm Lead Capture (static HTML)</a> &bull; <a href="../p/static-home-services-lead-capture.html">Home Services Lead Capture (static HTML)</a> &bull; <a href="../p/static-restaurant-cafe-lead-capture.html">Restaurant Cafe Lead Capture (static HTML)</a></p>
+</div>
+<footer><div class="wrap">
+  <p>CALIGEX — Niche website &amp; automation kits, finished and ready to deploy.</p>
+  <p>Questions? Reply to your delivery email. · Demo, not tax advice.</p>
+</div></footer>
+</body></html>
