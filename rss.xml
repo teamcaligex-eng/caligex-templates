@@ -5,9 +5,25 @@
   <link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link>
   <description>Practical write-ups from CALIGEX on picking a website or automation template, deploying it, importing n8n workflows and licensing work for a client.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 18:13:33 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 18:22:05 GMT</lastBuildDate>
   <atom:link href="https://teamcaligex-eng.github.io/caligex-templates/rss.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://teamcaligex-eng.github.io/caligex-templates/favicon-180.png</url><title>CALIGEX</title><link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link></image>
+  <item>
+    <title>What a $20 n8n invoice-billing pack automates for an auto repair shop</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-invoice-billing-pack-automates-for-an-auto-repair-shop-42oi</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-invoice-billing-pack-automates-for-an-auto-repair-shop-42oi</guid>
+    <pubDate>Sun, 13 Dec 2026 18:17:28 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;The invoice is the last thing an auto repair shop does, and the thing that decides whether the job was profitable. A car comes in at 9am, the work finishes at 3pm, and the estimate - the one the customer agreed to on Monday - gets typed out again from scratch, with the parts added from memory, by whoever is still there at 6pm.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;That gap between the estimate and the invoice is where money qu</description>
+  </item>
+  <item>
+    <title>What a $20 n8n lead-capture pack automates for a home bakery</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-a-home-bakery-4bn7</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-a-home-bakery-4bn7</guid>
+    <pubDate>Sun, 13 Dec 2026 18:16:22 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Home baking businesses do not have a lead problem. They have a &amp;lt;em&amp;gt;reply-time&amp;lt;/em&amp;gt; problem. The order form came in at 9pm, the reply went out the next morning, and by then the customer had bought the same cake from the bakery down the road.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;For a one-person kitchen that is the whole business: the order is usually in a DM thread, the quote is typed from scratch every time, and t</description>
+  </item>
   <item>
     <title>What a $20 n8n lead-capture pack automates for a wedding photographer</title>
     <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-a-wedding-photographer-17dn</link>
@@ -102,7 +118,7 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/before-you-buy-a-20-n8n-workflow-pack-what-the-accounting-firm-invoice-billing-kit-ships-with-2ha2</guid>
     <pubDate>Sat, 12 Dec 2026 16:42:28 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;n8n workflow packs are one of the most misunderstood things you can buy, usually because the listing photo looks like a finished pipeline and the JSON behind it is a starting point. Here is the exact delivery for the $20 Accounting Firm Invoice Billing automation pack, so you can decide before you pay.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;</description>
+    <description>n8n workflow packs are one of the most misunderstood things you can buy, usually because the listing...</description>
   </item>
   <item>
     <title>What a $10 dental clinic booking template actually includes (and the 4 things you still have to buy)</title>
@@ -110,7 +126,7 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-10-dental-clinic-booking-template-actually-includes-and-the-4-things-you-still-have-to-buy-16k1</guid>
     <pubDate>Sat, 12 Dec 2026 16:36:44 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;A lot of &quot;website template&quot; listings describe a vibe. This one describes the delivery.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $10 Dental Clinic Appointment Booking template is, and exactly what it is not.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;/tr&amp;gt; &amp;lt;/thead&amp;gt; &amp;l</description>
+    <description>A lot of &quot;website template&quot; listings describe a vibe. This one describes the delivery. Here is...</description>
   </item>
   <item>
     <title>SEO for Template-Based Sites</title>
