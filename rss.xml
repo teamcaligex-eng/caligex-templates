@@ -5,9 +5,25 @@
   <link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link>
   <description>Practical write-ups from CALIGEX on picking a website or automation template, deploying it, importing n8n workflows and licensing work for a client.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 18:49:48 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 21:45:47 GMT</lastBuildDate>
   <atom:link href="https://teamcaligex-eng.github.io/caligex-templates/rss.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://teamcaligex-eng.github.io/caligex-templates/favicon-180.png</url><title>CALIGEX</title><link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link></image>
+  <item>
+    <title>How to stop duplicate leads in n8n: validate, de-duplicate, score, and notify Slack in one chain</title>
+    <link>https://dev.to/caligexmomentumlab/how-to-stop-duplicate-leads-in-n8n-validate-de-duplicate-score-and-notify-slack-in-one-chain-38bi</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/how-to-stop-duplicate-leads-in-n8n-validate-de-duplicate-score-and-notify-slack-in-one-chain-38bi</guid>
+    <pubDate>Sun, 13 Dec 2026 21:44:07 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;A webhook fires. Someone submits the contact form. Later the same person submits it again from another form, the integration retries the first one, and now your sales team has three rows for one human and two phone calls that start with &quot;sorry, have I already spoken to you?&quot;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is the chain that fixes it - validate, de-duplicate, score, notify - and the exact spots where each duplicate c</description>
+  </item>
+  <item>
+    <title>How to build an n8n workflow that syncs a Google Sheets knowledge base into OpenAI embeddings (and pings Slack)</title>
+    <link>https://dev.to/caligexmomentumlab/how-to-build-an-n8n-workflow-that-syncs-a-google-sheets-knowledge-base-into-openai-embeddings-and-1db3</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/how-to-build-an-n8n-workflow-that-syncs-a-google-sheets-knowledge-base-into-openai-embeddings-and-1db3</guid>
+    <pubDate>Sun, 13 Dec 2026 21:43:43 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Every team that bolts a chatbot onto its own documentation ends up rebuilding the same ingestion chain: read the rows, skip the blanks, embed the text, push the vectors into a store, and tell a human that it worked.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is that chain, node by node, with the settings that matter, so you can copy it instead of rebuilding it.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; The chain in one line &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;Sc</description>
+  </item>
   <item>
     <title>What a $20 n8n invoice-billing pack automates for an auto repair shop</title>
     <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-invoice-billing-pack-automates-for-an-auto-repair-shop-42oi</link>
@@ -102,7 +118,7 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/10-restaurant-storefront-template-what-you-get-and-what-you-still-need-to-run-it-1nde</guid>
     <pubDate>Sat, 12 Dec 2026 16:53:38 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;A restaurant site has one job: stop a scroll and get the visitor to a table, a booking or a phone call. Here is what the $10 Restaurant Cafe Storefront template does, and the three jobs it deliberately leaves to you.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;/tr&amp;gt; &amp;lt;/thead</description>
+    <description>A restaurant site has one job: stop a scroll and get the visitor to a table, a booking or a phone...</description>
   </item>
   <item>
     <title>What a $15 Next.js real estate lead capture template ships with, and how to deploy it</title>
@@ -110,7 +126,7 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-15-nextjs-real-estate-lead-capture-template-ships-with-and-how-to-deploy-it-1b0f</guid>
     <pubDate>Sat, 12 Dec 2026 16:48:06 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Next.js 15 with the App Router, TypeScript and Tailwind, static-export ready. Here is exactly what that means for a $15 Real Estate Lead Capture template, and how you get it live.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;/tr&amp;gt; &amp;lt;/thead&amp;gt; &amp;lt;tbody&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;td&amp;</description>
+    <description>Next.js 15 with the App Router, TypeScript and Tailwind, static-export ready. Here is exactly what...</description>
   </item>
   <item>
     <title>Before you buy a $20 n8n workflow pack: what the accounting-firm invoice billing kit ships with</title>
