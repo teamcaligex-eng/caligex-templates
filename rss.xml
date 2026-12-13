@@ -5,104 +5,40 @@
   <link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link>
   <description>Practical write-ups from CALIGEX on picking a website or automation template, deploying it, importing n8n workflows and licensing work for a client.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 13:30:31 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 13:40:47 GMT</lastBuildDate>
   <atom:link href="https://teamcaligex-eng.github.io/caligex-templates/rss.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://teamcaligex-eng.github.io/caligex-templates/favicon-180.png</url><title>CALIGEX</title><link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link></image>
   <item>
-    <title>The Day 0/2/5/9 follow-up rhythm that stops freelance leads going cold</title>
-    <link>https://dev.to/faasss/the-day-0259-follow-up-rhythm-that-stops-freelance-leads-going-cold-1peg</link>
-    <guid isPermaLink="true">https://dev.to/faasss/the-day-0259-follow-up-rhythm-that-stops-freelance-leads-going-cold-1peg</guid>
-    <pubDate>Sun, 13 Dec 2026 13:26:36 GMT</pubDate>
+    <title>What a $20 n8n invoice billing pack automates for a pet care business</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-invoice-billing-pack-automates-for-a-pet-care-business-45bc</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-invoice-billing-pack-automates-for-a-pet-care-business-45bc</guid>
+    <pubDate>Sun, 13 Dec 2026 10:07:23 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Most freelance leads do not say no. They go quiet. The fix is rarely a better pitch — it is a boring, repeatable follow-up rhythm you actually stick to.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is the rhythm I use and give away for free:&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Day 0 — same day:&amp;lt;/strong&amp;gt; Reply within the hour if you can. Restate their problem in one sentence, name the next step, and give a date. Example: &quot;You </description>
+    <description>&amp;lt;p&amp;gt;Groomers, daycares and mobile vets all run on the same back office problem: the work is done, the invoice is not sent, and the reminder has to be sent by hand. That is not a software problem, it is a missing-handoff problem - and it is exactly the kind of thing a workflow pack can remove.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is what the $20 Pet Care Invoice Billing n8n Automation Pack does, and where it stops.&amp;lt;/p&amp;gt; </description>
   </item>
   <item>
-    <title>REA: helping your AI assistant understand compiled software</title>
-    <link>https://dev.to/dalby/rea-helping-your-ai-assistant-understand-compiled-software-5cgo</link>
-    <guid isPermaLink="true">https://dev.to/dalby/rea-helping-your-ai-assistant-understand-compiled-software-5cgo</guid>
-    <pubDate>Sun, 13 Dec 2026 13:25:51 GMT</pubDate>
+    <title>A $15 fitness gym booking site: what the Next.js 15 template actually ships</title>
+    <link>https://dev.to/caligexmomentumlab/a-15-fitness-gym-booking-site-what-the-nextjs-15-template-actually-ships-5fjj</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/a-15-fitness-gym-booking-site-what-the-nextjs-15-template-actually-ships-5fjj</guid>
+    <pubDate>Sun, 13 Dec 2026 09:37:22 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;Originally published as a Technical Brief on &amp;lt;a href=&quot;https://dalby.md/briefs/rea-reverse-engineer-anything&quot; rel=&quot;noopener noreferrer&quot;&amp;gt;dalby.md&amp;lt;/a&amp;gt;.&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;REA gives an AI assistant tools to inspect applications, compiled files and websites. You can ask how a feature works and ask for the findings behind the answer, even when you do not have its source.&amp;lt;/p&amp;gt; </description>
+    <description>&amp;lt;p&amp;gt;Gym websites have a specific job that a brochure site cannot do: take a class booking from someone who is already on their phone, while they are still deciding. The page has to load fast, say what the session is and when it runs, and make the next step obvious.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $15 Fitness Gym Appointment Booking Website Template ships, and exactly where it stops.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;</description>
   </item>
   <item>
-    <title>What is a golden dataset? How to build one for LLM and AI agent evaluation, and keep it from going stale</title>
-    <link>https://dev.to/shubhampalriwala/what-is-a-golden-dataset-how-to-build-one-for-llm-and-ai-agent-evaluation-and-keep-it-from-going-29aj</link>
-    <guid isPermaLink="true">https://dev.to/shubhampalriwala/what-is-a-golden-dataset-how-to-build-one-for-llm-and-ai-agent-evaluation-and-keep-it-from-going-29aj</guid>
-    <pubDate>Sun, 13 Dec 2026 13:25:41 GMT</pubDate>
+    <title>A $10 law firm website template: what the static HTML kit ships with</title>
+    <link>https://dev.to/caligexmomentumlab/a-10-law-firm-website-template-what-the-static-html-kit-ships-with-5h15</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/a-10-law-firm-website-template-what-the-static-html-kit-ships-with-5h15</guid>
+    <pubDate>Sun, 13 Dec 2026 09:30:08 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;A golden dataset is a curated, reviewed set of test cases for an LLM application or AI agent: realistic inputs, each paired with a trusted definition of a correct result, that you rerun on every change and compare with the last run.&amp;lt;/strong&amp;gt; &quot;Golden&quot; means someone who knows the domain has checked every row, so when the score drops you can conclude the change broke something rather than su</description>
+    <description>&amp;lt;p&amp;gt;A small law firm's website has one job: let a prospective client describe a matter and reach the firm without losing the message in a voicemail. Everything else - the practice area pages, the credibility block, the fee posture - is context around that one path.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $10 Law Firm Lead Capture Website Template ships, and exactly where it stops.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What y</description>
   </item>
   <item>
-    <title>Sustainable Growth Marketing Practices for Climate Tech Ventures</title>
-    <link>https://dev.to/tadikamallamanaswini/sustainable-growth-marketing-practices-for-climate-tech-ventures-524b</link>
-    <guid isPermaLink="true">https://dev.to/tadikamallamanaswini/sustainable-growth-marketing-practices-for-climate-tech-ventures-524b</guid>
-    <pubDate>Sun, 13 Dec 2026 13:25:31 GMT</pubDate>
+    <title>A $10 home services lead-capture site: what the HTML template actually ships</title>
+    <link>https://dev.to/caligexmomentumlab/a-10-home-services-lead-capture-site-what-the-html-template-actually-ships-551p</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/a-10-home-services-lead-capture-site-what-the-html-template-actually-ships-551p</guid>
+    <pubDate>Sun, 13 Dec 2026 09:11:51 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;The next generation of climate-tech companies won't grow simply by selling a greener future. They'll grow by proving that sustainability delivers measurable business value.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Climate technology startups are entering an important stage of commercial development. Renewable energy, battery storage, electric mobility, carbon management and energy-efficiency solutions are attracting growing atten</description>
-  </item>
-  <item>
-    <title>How to Read Newsletters on Your Kindle (Without Giving an App Access to Your Gmail)</title>
-    <link>https://dev.to/newsstand_email/how-to-read-newsletters-on-your-kindle-without-giving-an-app-access-to-your-gmail-5b4d</link>
-    <guid isPermaLink="true">https://dev.to/newsstand_email/how-to-read-newsletters-on-your-kindle-without-giving-an-app-access-to-your-gmail-5b4d</guid>
-    <pubDate>Sun, 13 Dec 2026 13:25:07 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Many newsletters are long reads, but they land in an inbox built for short messages. A Kindle is a much better place for them: no notifications, a screen that's easy on the eyes, and a clear end to the reading session.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The hard part is getting the newsletters there. Below are the three main approaches we've seen work, what each one costs you in setup and privacy, and where each one falls s</description>
-  </item>
-  <item>
-    <title>Eval-driven development: what it is, how it differs from TDD, and how to keep the evals fresh after launch</title>
-    <link>https://dev.to/shubhampalriwala/eval-driven-development-what-it-is-how-it-differs-from-tdd-and-how-to-keep-the-evals-fresh-after-6jh</link>
-    <guid isPermaLink="true">https://dev.to/shubhampalriwala/eval-driven-development-what-it-is-how-it-differs-from-tdd-and-how-to-keep-the-evals-fresh-after-6jh</guid>
-    <pubDate>Sun, 13 Dec 2026 13:25:00 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Eval-driven development (EDD) means you write down what good looks like as an eval before you change your LLM app or AI agent, then judge every change by running that eval and comparing the result with the last run.&amp;lt;/strong&amp;gt; It is test-driven development adapted to software whose output varies from run to run: the checks are code, LLM judges or people, the result is a pass rate rather tha</description>
-  </item>
-  <item>
-    <title>How much does it cost to store one photo for a year?</title>
-    <link>https://dev.to/systemdesignsimple/how-much-does-it-cost-to-store-one-photo-for-a-year-35b7</link>
-    <guid isPermaLink="true">https://dev.to/systemdesignsimple/how-much-does-it-cost-to-store-one-photo-for-a-year-35b7</guid>
-    <pubDate>Sun, 13 Dec 2026 13:24:55 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;One 4 MB photo costs about a tenth of a cent a year to store in the cloud. The traps are not the rent. They are the minimums, the requests, and above all the downloads.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A stored photo pays three times. It pays rent for the space it sits in. It pays a toll every time someone opens it. And it pays a fee every time it moves in or out. The rent is the smallest of the three, and it is the only </description>
-  </item>
-  <item>
-    <title>A sharp reminder for agent CI: a green terminal status is not proof the right run produced the outcome. Run identity, ordering, and the missing-run case all deserve a test.</title>
-    <link>https://dev.to/ajirichest/a-sharp-reminder-for-agent-ci-a-green-terminal-status-is-not-proof-the-right-run-produced-the-2edg</link>
-    <guid isPermaLink="true">https://dev.to/ajirichest/a-sharp-reminder-for-agent-ci-a-green-terminal-status-is-not-proof-the-right-run-produced-the-2edg</guid>
-    <pubDate>Sun, 13 Dec 2026 13:24:51 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;div class=&quot;ltag__link--embedded&quot;&amp;gt; &amp;lt;div class=&quot;crayons-story &quot;&amp;gt; &amp;lt;a href=&quot;https://dev.to/gde/can-one-agent-run-pass-another-runs-ci-checks-5cmh&quot; class=&quot;crayons-story__hidden-navigation-link&quot;&amp;gt;Can One Agent Run Pass Another Run’s CI Checks?&amp;lt;/a&amp;gt; &amp;lt;div class=&quot;crayons-story__body crayons-story__body-full_post&quot;&amp;gt; &amp;lt;div class=&quot;crayons-story__top&quot;&amp;gt; &amp;lt;div class=&quot;crayons-story__meta&quot;&amp;gt; &amp;lt;d</description>
-  </item>
-  <item>
-    <title>A browser can fake an incoming phone call well enough to fool a six-year-old</title>
-    <link>https://dev.to/gifable/a-browser-can-fake-an-incoming-phone-call-well-enough-to-fool-a-six-year-old-3p5b</link>
-    <guid isPermaLink="true">https://dev.to/gifable/a-browser-can-fake-an-incoming-phone-call-well-enough-to-fool-a-six-year-old-3p5b</guid>
-    <pubDate>Sun, 13 Dec 2026 13:24:46 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Passive video does not convince a child. An interactive screen does. That is the whole trick behind a fake incoming call that runs in a browser tab: a ringtone, a caller name, a green Accept button, and only after the child taps it does the message play.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The child is not watching a video. They are answering a phone. That changes everything about how the illusion holds, because the delay be</description>
-  </item>
-  <item>
-    <title>How much does an API cost? One million requests, priced line by line</title>
-    <link>https://dev.to/systemdesignsimple/how-much-does-an-api-cost-one-million-requests-priced-line-by-line-7j4</link>
-    <guid isPermaLink="true">https://dev.to/systemdesignsimple/how-much-does-an-api-cost-one-million-requests-priced-line-by-line-7j4</guid>
-    <pubDate>Sun, 13 Dec 2026 13:24:36 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;One million API requests cost about $2.72 on AWS, priced line by line from the official pages. Every request pays four times: a door charge for being received, the time and memory it runs on, the bytes it sends back out, and the logs it writes.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The running example is a product list endpoint. A phone app asks for the catalogue, the API answers with 2 KB of JSON, and the work takes 100 milli</description>
-  </item>
-  <item>
-    <title>Anthropic bans Claude from breaking encryption. Here is what that actually means.</title>
-    <link>https://dev.to/systemdesignsimple/anthropic-bans-claude-from-breaking-encryption-here-is-what-that-actually-means-14ed</link>
-    <guid isPermaLink="true">https://dev.to/systemdesignsimple/anthropic-bans-claude-from-breaking-encryption-here-is-what-that-actually-means-14ed</guid>
-    <pubDate>Sun, 13 Dec 2026 13:24:16 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;On December 8, Anthropic changed its Usage Policy and switched on safeguards that stop Claude from helping anyone develop new ways to break widely used cryptography. The ban is live on the three most advanced models: Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The &amp;lt;a href=&quot;https://claude.com/changelog/cyber-safeguards-cryptanalysis&quot; rel=&quot;noopener noreferrer&quot;&amp;gt;Anthropic changelog&amp;lt;/a&amp;gt; puts it in one</description>
-  </item>
-  <item>
-    <title>Confident AI and DeepEval alternatives (2026): open-source frameworks and hosted platforms compared</title>
-    <link>https://dev.to/shubhampalriwala/confident-ai-and-deepeval-alternatives-2026-open-source-frameworks-and-hosted-platforms-compared-6al</link>
-    <guid isPermaLink="true">https://dev.to/shubhampalriwala/confident-ai-and-deepeval-alternatives-2026-open-source-frameworks-and-hosted-platforms-compared-6al</guid>
-    <pubDate>Sun, 13 Dec 2026 13:23:39 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;The best alternatives to DeepEval are Promptfoo for YAML tests with red teaming, Inspect AI for sandboxed agent evals, Ragas for RAG metrics, and Opik for a pytest integration backed by a free self-hosted platform. The best alternatives to Confident AI, DeepEval's hosted platform, are Agnost AI for judging production agent conversations, Langfuse and Opik for open source, Arize for managed eval</description>
+    <description>&amp;lt;p&amp;gt;Plumbers, electricians, roofers and HVAC companies all ask for the same thing: a website where a stranger can describe the job and get a callback. The site is not the hard part. The hard part is that most &quot;cheap website&quot; products stop at a page that looks the part and quietly does nothing.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $10 Home Services Lead Capture Website Template ships, and exactly where it </description>
   </item>
   <item>
     <title>The 15-minute acceptance test for a website template</title>
@@ -111,6 +47,46 @@
     <pubDate>Sun, 13 Dec 2026 09:08:53 GMT</pubDate>
     <category>Hashnode</category>
     <description>You bought a template. Before you ship it to a client - or put it live yourself - run this checklist. It takes about fifteen minutes and it catches the…</description>
+  </item>
+  <item>
+    <title>What a $20 n8n lead capture pack actually automates (and what it does not)</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-actually-automates-and-what-it-does-not-43j1</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-actually-automates-and-what-it-does-not-43j1</guid>
+    <pubDate>Sat, 12 Dec 2026 20:04:56 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Most &quot;lead capture&quot; listings stop at the form. The form is the cheap part - what happens to the enquiry afterwards is where the money and the hours go.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $20 Accounting Firm Lead Capture n8n automation pack does, and exactly where it stops.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; </description>
+  </item>
+  <item>
+    <title>$10 restaurant storefront template: what you get, and what you still need to run it</title>
+    <link>https://dev.to/caligexmomentumlab/10-restaurant-storefront-template-what-you-get-and-what-you-still-need-to-run-it-1nde</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/10-restaurant-storefront-template-what-you-get-and-what-you-still-need-to-run-it-1nde</guid>
+    <pubDate>Sat, 12 Dec 2026 16:53:38 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;A restaurant site has one job: stop a scroll and get the visitor to a table, a booking or a phone call. Here is what the $10 Restaurant Cafe Storefront template does, and the three jobs it deliberately leaves to you.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;/tr&amp;gt; &amp;lt;/thead</description>
+  </item>
+  <item>
+    <title>What a $15 Next.js real estate lead capture template ships with, and how to deploy it</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-15-nextjs-real-estate-lead-capture-template-ships-with-and-how-to-deploy-it-1b0f</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-15-nextjs-real-estate-lead-capture-template-ships-with-and-how-to-deploy-it-1b0f</guid>
+    <pubDate>Sat, 12 Dec 2026 16:48:06 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Next.js 15 with the App Router, TypeScript and Tailwind, static-export ready. Here is exactly what that means for a $15 Real Estate Lead Capture template, and how you get it live.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;/tr&amp;gt; &amp;lt;/thead&amp;gt; &amp;lt;tbody&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;td&amp;</description>
+  </item>
+  <item>
+    <title>Before you buy a $20 n8n workflow pack: what the accounting-firm invoice billing kit ships with</title>
+    <link>https://dev.to/caligexmomentumlab/before-you-buy-a-20-n8n-workflow-pack-what-the-accounting-firm-invoice-billing-kit-ships-with-2ha2</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/before-you-buy-a-20-n8n-workflow-pack-what-the-accounting-firm-invoice-billing-kit-ships-with-2ha2</guid>
+    <pubDate>Sat, 12 Dec 2026 16:42:28 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;n8n workflow packs are one of the most misunderstood things you can buy, usually because the listing photo looks like a finished pipeline and the JSON behind it is a starting point. Here is the exact delivery for the $20 Accounting Firm Invoice Billing automation pack, so you can decide before you pay.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;</description>
+  </item>
+  <item>
+    <title>What a $10 dental clinic booking template actually includes (and the 4 things you still have to buy)</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-10-dental-clinic-booking-template-actually-includes-and-the-4-things-you-still-have-to-buy-16k1</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-10-dental-clinic-booking-template-actually-includes-and-the-4-things-you-still-have-to-buy-16k1</guid>
+    <pubDate>Sat, 12 Dec 2026 16:36:44 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;A lot of &quot;website template&quot; listings describe a vibe. This one describes the delivery.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $10 Dental Clinic Appointment Booking template is, and exactly what it is not.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;&amp;lt;/th&amp;gt; &amp;lt;/tr&amp;gt; &amp;lt;/thead&amp;gt; &amp;l</description>
   </item>
   <item>
     <title>SEO for Template-Based Sites</title>
@@ -199,6 +175,30 @@
     <pubDate>Sat, 12 Dec 2026 14:01:27 GMT</pubDate>
     <category>Hashnode</category>
     <description>An appointment booking page lets visitors request a time slot. CALIGEX booking templates are frontend demos: they capture the request, but they do not…</description>
+  </item>
+  <item>
+    <title>Launch Checklist for a Local Service Business</title>
+    <link>https://dev.to/caligexmomentumlab/launch-checklist-for-a-local-service-business-j0f</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/launch-checklist-for-a-local-service-business-j0f</guid>
+    <pubDate>Sat, 12 Dec 2026 10:13:34 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Launching a local service site from a CALIGEX template takes about a day once the content is ready. This checklist covers what to do before you point your domain at the live site.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; Before you buy &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;Pick the kit matching your niche and service type (lead capture, booking, storefront, and more across 30 niches).&amp;lt;/p&amp;gt; &amp;lt;ul&amp;gt; &amp;lt;li&amp;gt;&amp;lt;p&amp;gt;Confirm the stack: s</description>
+  </item>
+  <item>
+    <title>Licensing a Template for Client Work</title>
+    <link>https://dev.to/caligexmomentumlab/licensing-a-template-for-client-work-3g62</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/licensing-a-template-for-client-work-3g62</guid>
+    <pubDate>Sat, 12 Dec 2026 10:12:39 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Launching a local service site from a CALIGEX template takes about a day once the content is ready. This checklist covers what to do before you point your domain at the live site.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; Before you buy &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;CALIGEX kits are commercial templates: you may use them to build websites and automations for clients. The license is not a resale right. This guide explains what is covered </description>
+  </item>
+  <item>
+    <title>Static vs Next.js vs n8n: Which Kit to Buy</title>
+    <link>https://dev.to/caligexmomentumlab/static-vs-nextjs-vs-n8n-which-kit-to-buy-12g6</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/static-vs-nextjs-vs-n8n-which-kit-to-buy-12g6</guid>
+    <pubDate>Sat, 12 Dec 2026 10:07:29 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;CALIGEX sells the same niches and types in three stacks: static HTML at $10, Next.js at $15, and n8n automation at $20. This guide compares what each stack actually is so you can buy the one that fits your project.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; Stack comparison &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;Stack&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;Price&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;</description>
   </item>
   <item>
     <title>Static vs Next.js vs n8n: which kit to buy for a small business</title>
