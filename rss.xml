@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+  <title>CALIGEX - guides on shipping template sites and automations</title>
+  <link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link>
+  <description>Practical write-ups from CALIGEX on picking a website or automation template, deploying it, importing n8n workflows and licensing work for a client.</description>
+  <language>en-us</language>
+  <lastBuildDate>Sun, 13 Dec 2026 13:30:31 GMT</lastBuildDate>
+  <atom:link href="https://teamcaligex-eng.github.io/caligex-templates/rss.xml" rel="self" type="application/rss+xml"/>
+  <image><url>https://teamcaligex-eng.github.io/caligex-templates/favicon-180.png</url><title>CALIGEX</title><link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link></image>
+  <item>
+    <title>The Day 0/2/5/9 follow-up rhythm that stops freelance leads going cold</title>
+    <link>https://dev.to/faasss/the-day-0259-follow-up-rhythm-that-stops-freelance-leads-going-cold-1peg</link>
+    <guid isPermaLink="true">https://dev.to/faasss/the-day-0259-follow-up-rhythm-that-stops-freelance-leads-going-cold-1peg</guid>
+    <pubDate>Sun, 13 Dec 2026 13:26:36 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Most freelance leads do not say no. They go quiet. The fix is rarely a better pitch — it is a boring, repeatable follow-up rhythm you actually stick to.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is the rhythm I use and give away for free:&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Day 0 — same day:&amp;lt;/strong&amp;gt; Reply within the hour if you can. Restate their problem in one sentence, name the next step, and give a date. Example: &quot;You </description>
+  </item>
+  <item>
+    <title>REA: helping your AI assistant understand compiled software</title>
+    <link>https://dev.to/dalby/rea-helping-your-ai-assistant-understand-compiled-software-5cgo</link>
+    <guid isPermaLink="true">https://dev.to/dalby/rea-helping-your-ai-assistant-understand-compiled-software-5cgo</guid>
+    <pubDate>Sun, 13 Dec 2026 13:25:51 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;Originally published as a Technical Brief on &amp;lt;a href=&quot;https://dalby.md/briefs/rea-reverse-engineer-anything&quot; rel=&quot;noopener noreferrer&quot;&amp;gt;dalby.md&amp;lt;/a&amp;gt;.&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;REA gives an AI assistant tools to inspect applications, compiled files and websites. You can ask how a feature works and ask for the findings behind the answer, even when you do not have its source.&amp;lt;/p&amp;gt; </description>
+  </item>
+  <item>
+    <title>What is a golden dataset? How to build one for LLM and AI agent evaluation, and keep it from going stale</title>
+    <link>https://dev.to/shubhampalriwala/what-is-a-golden-dataset-how-to-build-one-for-llm-and-ai-agent-evaluation-and-keep-it-from-going-29aj</link>
+    <guid isPermaLink="true">https://dev.to/shubhampalriwala/what-is-a-golden-dataset-how-to-build-one-for-llm-and-ai-agent-evaluation-and-keep-it-from-going-29aj</guid>
+    <pubDate>Sun, 13 Dec 2026 13:25:41 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;A golden dataset is a curated, reviewed set of test cases for an LLM application or AI agent: realistic inputs, each paired with a trusted definition of a correct result, that you rerun on every change and compare with the last run.&amp;lt;/strong&amp;gt; &quot;Golden&quot; means someone who knows the domain has checked every row, so when the score drops you can conclude the change broke something rather than su</description>
+  </item>
+  <item>
+    <title>Sustainable Growth Marketing Practices for Climate Tech Ventures</title>
+    <link>https://dev.to/tadikamallamanaswini/sustainable-growth-marketing-practices-for-climate-tech-ventures-524b</link>
+    <guid isPermaLink="true">https://dev.to/tadikamallamanaswini/sustainable-growth-marketing-practices-for-climate-tech-ventures-524b</guid>
+    <pubDate>Sun, 13 Dec 2026 13:25:31 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;The next generation of climate-tech companies won't grow simply by selling a greener future. They'll grow by proving that sustainability delivers measurable business value.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Climate technology startups are entering an important stage of commercial development. Renewable energy, battery storage, electric mobility, carbon management and energy-efficiency solutions are attracting growing atten</description>
+  </item>
+  <item>
+    <title>How to Read Newsletters on Your Kindle (Without Giving an App Access to Your Gmail)</title>
+    <link>https://dev.to/newsstand_email/how-to-read-newsletters-on-your-kindle-without-giving-an-app-access-to-your-gmail-5b4d</link>
+    <guid isPermaLink="true">https://dev.to/newsstand_email/how-to-read-newsletters-on-your-kindle-without-giving-an-app-access-to-your-gmail-5b4d</guid>
+    <pubDate>Sun, 13 Dec 2026 13:25:07 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Many newsletters are long reads, but they land in an inbox built for short messages. A Kindle is a much better place for them: no notifications, a screen that's easy on the eyes, and a clear end to the reading session.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The hard part is getting the newsletters there. Below are the three main approaches we've seen work, what each one costs you in setup and privacy, and where each one falls s</description>
+  </item>
+  <item>
+    <title>Eval-driven development: what it is, how it differs from TDD, and how to keep the evals fresh after launch</title>
+    <link>https://dev.to/shubhampalriwala/eval-driven-development-what-it-is-how-it-differs-from-tdd-and-how-to-keep-the-evals-fresh-after-6jh</link>
+    <guid isPermaLink="true">https://dev.to/shubhampalriwala/eval-driven-development-what-it-is-how-it-differs-from-tdd-and-how-to-keep-the-evals-fresh-after-6jh</guid>
+    <pubDate>Sun, 13 Dec 2026 13:25:00 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Eval-driven development (EDD) means you write down what good looks like as an eval before you change your LLM app or AI agent, then judge every change by running that eval and comparing the result with the last run.&amp;lt;/strong&amp;gt; It is test-driven development adapted to software whose output varies from run to run: the checks are code, LLM judges or people, the result is a pass rate rather tha</description>
+  </item>
+  <item>
+    <title>How much does it cost to store one photo for a year?</title>
+    <link>https://dev.to/systemdesignsimple/how-much-does-it-cost-to-store-one-photo-for-a-year-35b7</link>
+    <guid isPermaLink="true">https://dev.to/systemdesignsimple/how-much-does-it-cost-to-store-one-photo-for-a-year-35b7</guid>
+    <pubDate>Sun, 13 Dec 2026 13:24:55 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;One 4 MB photo costs about a tenth of a cent a year to store in the cloud. The traps are not the rent. They are the minimums, the requests, and above all the downloads.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;A stored photo pays three times. It pays rent for the space it sits in. It pays a toll every time someone opens it. And it pays a fee every time it moves in or out. The rent is the smallest of the three, and it is the only </description>
+  </item>
+  <item>
+    <title>A sharp reminder for agent CI: a green terminal status is not proof the right run produced the outcome. Run identity, ordering, and the missing-run case all deserve a test.</title>
+    <link>https://dev.to/ajirichest/a-sharp-reminder-for-agent-ci-a-green-terminal-status-is-not-proof-the-right-run-produced-the-2edg</link>
+    <guid isPermaLink="true">https://dev.to/ajirichest/a-sharp-reminder-for-agent-ci-a-green-terminal-status-is-not-proof-the-right-run-produced-the-2edg</guid>
+    <pubDate>Sun, 13 Dec 2026 13:24:51 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;div class=&quot;ltag__link--embedded&quot;&amp;gt; &amp;lt;div class=&quot;crayons-story &quot;&amp;gt; &amp;lt;a href=&quot;https://dev.to/gde/can-one-agent-run-pass-another-runs-ci-checks-5cmh&quot; class=&quot;crayons-story__hidden-navigation-link&quot;&amp;gt;Can One Agent Run Pass Another Run’s CI Checks?&amp;lt;/a&amp;gt; &amp;lt;div class=&quot;crayons-story__body crayons-story__body-full_post&quot;&amp;gt; &amp;lt;div class=&quot;crayons-story__top&quot;&amp;gt; &amp;lt;div class=&quot;crayons-story__meta&quot;&amp;gt; &amp;lt;d</description>
+  </item>
+  <item>
+    <title>A browser can fake an incoming phone call well enough to fool a six-year-old</title>
+    <link>https://dev.to/gifable/a-browser-can-fake-an-incoming-phone-call-well-enough-to-fool-a-six-year-old-3p5b</link>
+    <guid isPermaLink="true">https://dev.to/gifable/a-browser-can-fake-an-incoming-phone-call-well-enough-to-fool-a-six-year-old-3p5b</guid>
+    <pubDate>Sun, 13 Dec 2026 13:24:46 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Passive video does not convince a child. An interactive screen does. That is the whole trick behind a fake incoming call that runs in a browser tab: a ringtone, a caller name, a green Accept button, and only after the child taps it does the message play.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The child is not watching a video. They are answering a phone. That changes everything about how the illusion holds, because the delay be</description>
+  </item>
+  <item>
+    <title>How much does an API cost? One million requests, priced line by line</title>
+    <link>https://dev.to/systemdesignsimple/how-much-does-an-api-cost-one-million-requests-priced-line-by-line-7j4</link>
+    <guid isPermaLink="true">https://dev.to/systemdesignsimple/how-much-does-an-api-cost-one-million-requests-priced-line-by-line-7j4</guid>
+    <pubDate>Sun, 13 Dec 2026 13:24:36 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;One million API requests cost about $2.72 on AWS, priced line by line from the official pages. Every request pays four times: a door charge for being received, the time and memory it runs on, the bytes it sends back out, and the logs it writes.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The running example is a product list endpoint. A phone app asks for the catalogue, the API answers with 2 KB of JSON, and the work takes 100 milli</description>
+  </item>
+  <item>
+    <title>Anthropic bans Claude from breaking encryption. Here is what that actually means.</title>
+    <link>https://dev.to/systemdesignsimple/anthropic-bans-claude-from-breaking-encryption-here-is-what-that-actually-means-14ed</link>
+    <guid isPermaLink="true">https://dev.to/systemdesignsimple/anthropic-bans-claude-from-breaking-encryption-here-is-what-that-actually-means-14ed</guid>
+    <pubDate>Sun, 13 Dec 2026 13:24:16 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;On December 8, Anthropic changed its Usage Policy and switched on safeguards that stop Claude from helping anyone develop new ways to break widely used cryptography. The ban is live on the three most advanced models: Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The &amp;lt;a href=&quot;https://claude.com/changelog/cyber-safeguards-cryptanalysis&quot; rel=&quot;noopener noreferrer&quot;&amp;gt;Anthropic changelog&amp;lt;/a&amp;gt; puts it in one</description>
+  </item>
+  <item>
+    <title>Confident AI and DeepEval alternatives (2026): open-source frameworks and hosted platforms compared</title>
+    <link>https://dev.to/shubhampalriwala/confident-ai-and-deepeval-alternatives-2026-open-source-frameworks-and-hosted-platforms-compared-6al</link>
+    <guid isPermaLink="true">https://dev.to/shubhampalriwala/confident-ai-and-deepeval-alternatives-2026-open-source-frameworks-and-hosted-platforms-compared-6al</guid>
+    <pubDate>Sun, 13 Dec 2026 13:23:39 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;The best alternatives to DeepEval are Promptfoo for YAML tests with red teaming, Inspect AI for sandboxed agent evals, Ragas for RAG metrics, and Opik for a pytest integration backed by a free self-hosted platform. The best alternatives to Confident AI, DeepEval's hosted platform, are Agnost AI for judging production agent conversations, Langfuse and Opik for open source, Arize for managed eval</description>
+  </item>
+  <item>
+    <title>The 15-minute acceptance test for a website template</title>
+    <link>https://caligexlab.hashnode.dev/the-15-minute-acceptance-test-for-a-website-template</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/the-15-minute-acceptance-test-for-a-website-template</guid>
+    <pubDate>Sun, 13 Dec 2026 09:08:53 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>You bought a template. Before you ship it to a client - or put it live yourself - run this checklist. It takes about fifteen minutes and it catches the…</description>
+  </item>
+  <item>
+    <title>SEO for Template-Based Sites</title>
+    <link>https://caligexlab.hashnode.dev/seo-for-template-based-sites</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/seo-for-template-based-sites</guid>
+    <pubDate>Sat, 12 Dec 2026 14:06:47 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>CALIGEX product pages include SEO fundamentals: title, meta description, canonical URL, og:image, and sitemap coverage. This guide explains what to check…</description>
+  </item>
+  <item>
+    <title>Next.js Static Export Deployment Checklist</title>
+    <link>https://caligexlab.hashnode.dev/next-js-static-export-deployment-checklist</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/next-js-static-export-deployment-checklist</guid>
+    <pubDate>Sat, 12 Dec 2026 14:06:14 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>CALIGEX Next.js kits ship as static exports: production-ready HTML files you can deploy to any static host. This checklist covers what to verify before…</description>
+  </item>
+  <item>
+    <title>Multi-Niche Agency Starter Kit</title>
+    <link>https://caligexlab.hashnode.dev/multi-niche-agency-starter-kit</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/multi-niche-agency-starter-kit</guid>
+    <pubDate>Sat, 12 Dec 2026 14:05:43 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>An agency serving different industries needs a different site for each niche. CALIGEX covers 30 niches with up to 10 site types each. This guide explains…</description>
+  </item>
+  <item>
+    <title>Licensing a Template for Client Work</title>
+    <link>https://caligexlab.hashnode.dev/licensing-a-template-for-client-work</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/licensing-a-template-for-client-work</guid>
+    <pubDate>Sat, 12 Dec 2026 14:05:14 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>CALIGEX kits are commercial templates: you may use them to build websites and automations for clients. The license is not a resale right. This guide…</description>
+  </item>
+  <item>
+    <title>Launch Checklist for a Local Service Business</title>
+    <link>https://caligexlab.hashnode.dev/launch-checklist-for-a-local-service-business</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/launch-checklist-for-a-local-service-business</guid>
+    <pubDate>Sat, 12 Dec 2026 14:04:40 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>Launching a local service site from a CALIGEX template takes about a day once the content is ready. This checklist covers what to do before you point your…</description>
+  </item>
+  <item>
+    <title>Invoice and Payment Workflow Automation</title>
+    <link>https://caligexlab.hashnode.dev/invoice-and-payment-workflow-automation</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/invoice-and-payment-workflow-automation</guid>
+    <pubDate>Sat, 12 Dec 2026 14:04:08 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>CALIGEX n8n invoice kits contain five structured workflows: invoice generation from completed jobs, payment tracking, a daily dunning schedule, weekly…</description>
+  </item>
+  <item>
+    <title>Importing n8n Workflows: Common Errors</title>
+    <link>https://caligexlab.hashnode.dev/importing-n8n-workflows-common-errors</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/importing-n8n-workflows-common-errors</guid>
+    <pubDate>Sat, 12 Dec 2026 14:03:36 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>CALIGEX n8n kits are import-ready workflow JSON files: invoice generation, payment tracking, dunning schedules, finance reconciliation, and monthly…</description>
+  </item>
+  <item>
+    <title>How to Write a Project Brief for a Template</title>
+    <link>https://caligexlab.hashnode.dev/how-to-write-a-project-brief-for-a-template</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/how-to-write-a-project-brief-for-a-template</guid>
+    <pubDate>Sat, 12 Dec 2026 14:03:05 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>A project brief keeps a template purchase from turning into scope creep. It states what the site must do, who supplies content, and which stack fits. This…</description>
+  </item>
+  <item>
+    <title>How to Launch a Lead-Capture Site in a Day</title>
+    <link>https://caligexlab.hashnode.dev/how-to-launch-a-lead-capture-site-in-a-day</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/how-to-launch-a-lead-capture-site-in-a-day</guid>
+    <pubDate>Sat, 12 Dec 2026 14:02:33 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>A lead-capture site does one thing: it collects visitor inquiries through a form so you can follow up. This guide walks through launching a static HTML…</description>
+  </item>
+  <item>
+    <title>Email and WhatsApp Follow-Up After a Lead Lands</title>
+    <link>https://caligexlab.hashnode.dev/email-and-whatsapp-follow-up-after-a-lead-lands</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/email-and-whatsapp-follow-up-after-a-lead-lands</guid>
+    <pubDate>Sat, 12 Dec 2026 14:01:58 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>Getting the form submission is only the first step. This guide explains what a CALIGEX intake form actually does after submit, how to connect email or…</description>
+  </item>
+  <item>
+    <title>Booking Pages That Reduce No-Shows</title>
+    <link>https://caligexlab.hashnode.dev/booking-pages-that-reduce-no-shows</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/booking-pages-that-reduce-no-shows</guid>
+    <pubDate>Sat, 12 Dec 2026 14:01:27 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>An appointment booking page lets visitors request a time slot. CALIGEX booking templates are frontend demos: they capture the request, but they do not…</description>
+  </item>
+  <item>
+    <title>Static vs Next.js vs n8n: which kit to buy for a small business</title>
+    <link>https://caligexlab.hashnode.dev/static-vs-next-js-vs-n8n-which-kit-to-buy-for-a-small-business</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/static-vs-next-js-vs-n8n-which-kit-to-buy-for-a-small-business</guid>
+    <pubDate>Sat, 12 Dec 2026 09:22:33 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>CALIGEX sells the same niches and types in three stacks: static HTML at $10, Next.js at $15, and n8n automation at $20. This guide compares what each stack…</description>
+  </item>
+  <item>
+    <title>Buy the template, don't rebuild it: n8n, Next.js, and static HTML for your niche</title>
+    <link>https://caligexlab.hashnode.dev/buy-the-template-don-t-rebuild-it-n8n-next-js-and-static-html-for-your-niche</link>
+    <guid isPermaLink="true">https://caligexlab.hashnode.dev/buy-the-template-don-t-rebuild-it-n8n-next-js-and-static-html-for-your-niche</guid>
+    <pubDate>Sat, 12 Dec 2026 01:15:39 GMT</pubDate>
+    <category>Hashnode</category>
+    <description>Most small businesses need the same five things: a hero section, a services list, a contact form, a footer, and a way to capture leads. Real estate agents…</description>
+  </item>
+</channel>
+</rss>
