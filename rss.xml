@@ -5,9 +5,17 @@
   <link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link>
   <description>Practical write-ups from CALIGEX on picking a website or automation template, deploying it, importing n8n workflows and licensing work for a client.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 13:40:47 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 16:59:18 GMT</lastBuildDate>
   <atom:link href="https://teamcaligex-eng.github.io/caligex-templates/rss.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://teamcaligex-eng.github.io/caligex-templates/favicon-180.png</url><title>CALIGEX</title><link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link></image>
+  <item>
+    <title>What a $20 n8n lead-capture pack automates for an accounting firm</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-an-accounting-firm-1102</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-an-accounting-firm-1102</guid>
+    <pubDate>Sun, 13 Dec 2026 16:52:07 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;The busiest month for an accounting firm is the one where every inbound message is the same question: &quot;what do I need to send you?&quot; Answering that message twenty times a day is not a job anyone should be doing between client calls.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;That single repeated handoff - intake, triage, tell the client what to send, chase the missing document - is exactly what a workflow pack can remove, and exactl</description>
+  </item>
   <item>
     <title>What a $20 n8n invoice billing pack automates for a pet care business</title>
     <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-invoice-billing-pack-automates-for-a-pet-care-business-45bc</link>
@@ -191,14 +199,6 @@
     <pubDate>Sat, 12 Dec 2026 10:12:39 GMT</pubDate>
     <category>dev.to</category>
     <description>&amp;lt;p&amp;gt;Launching a local service site from a CALIGEX template takes about a day once the content is ready. This checklist covers what to do before you point your domain at the live site.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; Before you buy &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;CALIGEX kits are commercial templates: you may use them to build websites and automations for clients. The license is not a resale right. This guide explains what is covered </description>
-  </item>
-  <item>
-    <title>Static vs Next.js vs n8n: Which Kit to Buy</title>
-    <link>https://dev.to/caligexmomentumlab/static-vs-nextjs-vs-n8n-which-kit-to-buy-12g6</link>
-    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/static-vs-nextjs-vs-n8n-which-kit-to-buy-12g6</guid>
-    <pubDate>Sat, 12 Dec 2026 10:07:29 GMT</pubDate>
-    <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;CALIGEX sells the same niches and types in three stacks: static HTML at $10, Next.js at $15, and n8n automation at $20. This guide compares what each stack actually is so you can buy the one that fits your project.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; Stack comparison &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; &amp;lt;th&amp;gt;Stack&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;Price&amp;lt;/th&amp;gt; &amp;lt;th&amp;gt;</description>
   </item>
   <item>
     <title>Static vs Next.js vs n8n: which kit to buy for a small business</title>
