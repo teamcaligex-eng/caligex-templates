@@ -5,9 +5,25 @@
   <link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link>
   <description>Practical write-ups from CALIGEX on picking a website or automation template, deploying it, importing n8n workflows and licensing work for a client.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 16:59:18 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 18:07:19 GMT</lastBuildDate>
   <atom:link href="https://teamcaligex-eng.github.io/caligex-templates/rss.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://teamcaligex-eng.github.io/caligex-templates/favicon-180.png</url><title>CALIGEX</title><link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link></image>
+  <item>
+    <title>What a $20 n8n lead-capture pack automates for a wedding photographer</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-a-wedding-photographer-17dn</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-a-wedding-photographer-17dn</guid>
+    <pubDate>Sun, 13 Dec 2026 18:06:12 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Wedding photography leads are the worst kind of lead to lose and the easiest kind to lose. A couple asks for availability, you reply with two dates, they say &quot;we will confirm tonight&quot;, and then you find out tomorrow that they booked someone else. The enquiry was never qualified, never logged, and never followed up - it just lived in an Instagram DM until it died.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;The fix is not more chasin</description>
+  </item>
+  <item>
+    <title>What a $20 n8n appointment-booking pack automates for a cleaning service</title>
+    <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-appointment-booking-pack-automates-for-a-cleaning-service-5a47</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-appointment-booking-pack-automates-for-a-cleaning-service-5a47</guid>
+    <pubDate>Sun, 13 Dec 2026 18:04:14 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;A cleaning service gets the same three messages every week: &amp;lt;em&amp;gt;can I book Thursday?&amp;lt;/em&amp;gt;, &amp;lt;em&amp;gt;how much for a deep clean?&amp;lt;/em&amp;gt;, and &amp;lt;em&amp;gt;are you free next Tuesday?&amp;lt;/em&amp;gt; Answering them means reading every channel, checking the calendar, remembering which slot was offered last week, and - the part that actually breaks - writing the confirmation so nobody shows up to an empty </description>
+  </item>
   <item>
     <title>What a $20 n8n lead-capture pack automates for an accounting firm</title>
     <link>https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-automates-for-an-accounting-firm-1102</link>
@@ -190,7 +206,7 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/launch-checklist-for-a-local-service-business-j0f</guid>
     <pubDate>Sat, 12 Dec 2026 10:13:34 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Launching a local service site from a CALIGEX template takes about a day once the content is ready. This checklist covers what to do before you point your domain at the live site.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; Before you buy &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;Pick the kit matching your niche and service type (lead capture, booking, storefront, and more across 30 niches).&amp;lt;/p&amp;gt; &amp;lt;ul&amp;gt; &amp;lt;li&amp;gt;&amp;lt;p&amp;gt;Confirm the stack: s</description>
+    <description>Launching a local service site from a CALIGEX template takes about a day once the content is ready....</description>
   </item>
   <item>
     <title>Licensing a Template for Client Work</title>
@@ -198,7 +214,87 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/licensing-a-template-for-client-work-3g62</guid>
     <pubDate>Sat, 12 Dec 2026 10:12:39 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Launching a local service site from a CALIGEX template takes about a day once the content is ready. This checklist covers what to do before you point your domain at the live site.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; Before you buy &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;CALIGEX kits are commercial templates: you may use them to build websites and automations for clients. The license is not a resale right. This guide explains what is covered </description>
+    <description>Launching a local service site from a CALIGEX template takes about a day once the content is ready....</description>
+  </item>
+  <item>
+    <title>Static vs Next.js vs n8n: Which Kit to Buy</title>
+    <link>https://dev.to/caligexmomentumlab/static-vs-nextjs-vs-n8n-which-kit-to-buy-12g6</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/static-vs-nextjs-vs-n8n-which-kit-to-buy-12g6</guid>
+    <pubDate>Sat, 12 Dec 2026 10:07:29 GMT</pubDate>
+    <category>dev.to</category>
+    <description>CALIGEX sells the same niches and types in three stacks: static HTML at $10, Next.js at $15, and n8n...</description>
+  </item>
+  <item>
+    <title>SEO for Template-Based Sites</title>
+    <link>https://dev.to/caligexmomentumlab/seo-for-template-based-sites-2g2f</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/seo-for-template-based-sites-2g2f</guid>
+    <pubDate>Sat, 12 Dec 2026 10:06:57 GMT</pubDate>
+    <category>dev.to</category>
+    <description>Launching a local service site from a CALIGEX template takes about a day once the content is ready....</description>
+  </item>
+  <item>
+    <title>Invoice and Payment Workflow Automation</title>
+    <link>https://dev.to/caligexmomentumlab/invoice-and-payment-workflow-automation-249c</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/invoice-and-payment-workflow-automation-249c</guid>
+    <pubDate>Sat, 12 Dec 2026 10:02:24 GMT</pubDate>
+    <category>dev.to</category>
+    <description>CALIGEX n8n invoice kits contain five structured workflows: invoice generation from completed jobs,...</description>
+  </item>
+  <item>
+    <title>How to Launch a Lead-Capture Site in a Day</title>
+    <link>https://dev.to/caligexmomentumlab/how-to-launch-a-lead-capture-site-in-a-day-48c</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/how-to-launch-a-lead-capture-site-in-a-day-48c</guid>
+    <pubDate>Sat, 12 Dec 2026 10:01:51 GMT</pubDate>
+    <category>dev.to</category>
+    <description>CALIGEX product pages include SEO fundamentals: title, meta description, canonical URL, og:image, and...</description>
+  </item>
+  <item>
+    <title>Next.js Static Export Deployment Checklist</title>
+    <link>https://dev.to/caligexmomentumlab/nextjs-static-export-deployment-checklist-1ef8</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/nextjs-static-export-deployment-checklist-1ef8</guid>
+    <pubDate>Sat, 12 Dec 2026 09:37:30 GMT</pubDate>
+    <category>dev.to</category>
+    <description>CALIGEX Next.js kits ship as static exports: production-ready HTML files you can deploy to any static...</description>
+  </item>
+  <item>
+    <title>Multi-Niche Agency Starter Kit</title>
+    <link>https://dev.to/caligexmomentumlab/multi-niche-agency-starter-kit-4gc6</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/multi-niche-agency-starter-kit-4gc6</guid>
+    <pubDate>Sat, 12 Dec 2026 09:37:03 GMT</pubDate>
+    <category>dev.to</category>
+    <description>CALIGEX n8n invoice kits contain five structured workflows: invoice generation from completed jobs,...</description>
+  </item>
+  <item>
+    <title>Importing n8n Workflows: Common Errors</title>
+    <link>https://dev.to/caligexmomentumlab/importing-n8n-workflows-common-errors-27eb</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/importing-n8n-workflows-common-errors-27eb</guid>
+    <pubDate>Sat, 12 Dec 2026 09:32:27 GMT</pubDate>
+    <category>dev.to</category>
+    <description>CALIGEX n8n kits are import-ready workflow JSON files: invoice generation, payment tracking, dunning...</description>
+  </item>
+  <item>
+    <title>How to Write a Project Brief for a Template</title>
+    <link>https://dev.to/caligexmomentumlab/how-to-write-a-project-brief-for-a-template-3gil</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/how-to-write-a-project-brief-for-a-template-3gil</guid>
+    <pubDate>Sat, 12 Dec 2026 09:31:54 GMT</pubDate>
+    <category>dev.to</category>
+    <description>A lead-capture site does one thing: it collects visitor inquiries through a form so you can follow...</description>
+  </item>
+  <item>
+    <title>Email and WhatsApp Follow-Up After a Lead Lands</title>
+    <link>https://dev.to/caligexmomentumlab/email-and-whatsapp-follow-up-after-a-lead-lands-4dej</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/email-and-whatsapp-follow-up-after-a-lead-lands-4dej</guid>
+    <pubDate>Sat, 12 Dec 2026 09:26:07 GMT</pubDate>
+    <category>dev.to</category>
+    <description>Getting the form submission is only the first step. This guide explains what a CALIGEX intake form...</description>
+  </item>
+  <item>
+    <title>Booking Pages That Reduce No-Shows</title>
+    <link>https://dev.to/caligexmomentumlab/booking-pages-that-reduce-no-shows-133</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/booking-pages-that-reduce-no-shows-133</guid>
+    <pubDate>Sat, 12 Dec 2026 09:25:49 GMT</pubDate>
+    <category>dev.to</category>
+    <description>An appointment booking page lets visitors request a time slot. CALIGEX booking templates are frontend...</description>
   </item>
   <item>
     <title>Static vs Next.js vs n8n: which kit to buy for a small business</title>
@@ -209,12 +305,92 @@
     <description>CALIGEX sells the same niches and types in three stacks: static HTML at $10, Next.js at $15, and n8n automation at $20. This guide compares what each stack…</description>
   </item>
   <item>
+    <title>Static HTML vs Next.js vs n8n: which template stack fits your next client project</title>
+    <link>https://dev.to/caligexmomentumlab/static-html-vs-nextjs-vs-n8n-which-template-stack-fits-your-next-client-project-2k39</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/static-html-vs-nextjs-vs-n8n-which-template-stack-fits-your-next-client-project-2k39</guid>
+    <pubDate>Sat, 12 Dec 2026 01:27:01 GMT</pubDate>
+    <category>dev.to</category>
+    <description>When you pitch a website or an automation to a client, the stack decision usually comes down to one...</description>
+  </item>
+  <item>
+    <title>n8n lead capture workflows for local service businesses: what actually gets automated</title>
+    <link>https://dev.to/caligexmomentumlab/n8n-lead-capture-workflows-for-local-service-businesses-what-actually-gets-automated-2hl0</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/n8n-lead-capture-workflows-for-local-service-businesses-what-actually-gets-automated-2hl0</guid>
+    <pubDate>Sat, 12 Dec 2026 01:26:23 GMT</pubDate>
+    <category>dev.to</category>
+    <description>Local service businesses—plumbers, electricians, cleaners, HVAC crews, and landscapers—live or die by...</description>
+  </item>
+  <item>
+    <title>Booking website templates: what a client portal needs beyond a contact form</title>
+    <link>https://dev.to/caligexmomentumlab/booking-website-templates-what-a-client-portal-needs-beyond-a-contact-form-a63</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/booking-website-templates-what-a-client-portal-needs-beyond-a-contact-form-a63</guid>
+    <pubDate>Sat, 12 Dec 2026 01:16:59 GMT</pubDate>
+    <category>dev.to</category>
+    <description>Booking Website Templates: What a Client Portal Needs Beyond a Contact Form A contact form...</description>
+  </item>
+  <item>
+    <title>How to deploy a static HTML template in 20 minutes (no build step, no framework)</title>
+    <link>https://dev.to/caligexmomentumlab/how-to-deploy-a-static-html-template-in-20-minutes-no-build-step-no-framework-15ma</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/how-to-deploy-a-static-html-template-in-20-minutes-no-build-step-no-framework-15ma</guid>
+    <pubDate>Sat, 12 Dec 2026 01:16:43 GMT</pubDate>
+    <category>dev.to</category>
+    <description>How to Deploy a Static HTML Template in 20 Minutes You have a static HTML template. You...</description>
+  </item>
+  <item>
     <title>Buy the template, don't rebuild it: n8n, Next.js, and static HTML for your niche</title>
     <link>https://caligexlab.hashnode.dev/buy-the-template-don-t-rebuild-it-n8n-next-js-and-static-html-for-your-niche</link>
     <guid isPermaLink="true">https://caligexlab.hashnode.dev/buy-the-template-don-t-rebuild-it-n8n-next-js-and-static-html-for-your-niche</guid>
     <pubDate>Sat, 12 Dec 2026 01:15:39 GMT</pubDate>
     <category>Hashnode</category>
     <description>Most small businesses need the same five things: a hero section, a services list, a contact form, a footer, and a way to capture leads. Real estate agents…</description>
+  </item>
+  <item>
+    <title>752 templates, 30 niches: what shipping website templates for every industry taught me</title>
+    <link>https://dev.to/caligexmomentumlab/752-templates-30-niches-what-shipping-website-templates-for-every-industry-taught-me-4362</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/752-templates-30-niches-what-shipping-website-templates-for-every-industry-taught-me-4362</guid>
+    <pubDate>Fri, 11 Dec 2026 23:18:07 GMT</pubDate>
+    <category>dev.to</category>
+    <description>We sell website templates. Not a website builder, not a design service — templates. Individual HTML...</description>
+  </item>
+  <item>
+    <title>An n8n follow-up sequence that runs itself: HubSpot deal to 3 AI emails over 10 days</title>
+    <link>https://dev.to/caligexmomentumlab/an-n8n-follow-up-sequence-that-runs-itself-hubspot-deal-to-3-ai-emails-over-10-days-i02</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/an-n8n-follow-up-sequence-that-runs-itself-hubspot-deal-to-3-ai-emails-over-10-days-i02</guid>
+    <pubDate>Fri, 11 Dec 2026 14:39:11 GMT</pubDate>
+    <category>dev.to</category>
+    <description>When a deal stage changes in HubSpot, the first follow-up email should go out immediately — not three...</description>
+  </item>
+  <item>
+    <title>I bought website templates instead of hiring a developer — here's what $10 gets you</title>
+    <link>https://dev.to/caligexmomentumlab/i-bought-website-templates-instead-of-hiring-a-developer-heres-what-10-gets-you-2e12</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/i-bought-website-templates-instead-of-hiring-a-developer-heres-what-10-gets-you-2e12</guid>
+    <pubDate>Fri, 11 Dec 2026 14:38:23 GMT</pubDate>
+    <category>dev.to</category>
+    <description>I needed two small business websites: a real estate landing page and a dental clinic appointment...</description>
+  </item>
+  <item>
+    <title>Static HTML templates for $10: when you don't need a framework</title>
+    <link>https://dev.to/caligexmomentumlab/static-html-templates-for-10-when-you-dont-need-a-framework-3n9m</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/static-html-templates-for-10-when-you-dont-need-a-framework-3n9m</guid>
+    <pubDate>Fri, 11 Dec 2026 13:44:18 GMT</pubDate>
+    <category>dev.to</category>
+    <description>Not every client site needs React. A real estate landing page and a dental clinic intake page are...</description>
+  </item>
+  <item>
+    <title>n8n template: webhook AI reply log to Google Sheets (stop rebuilding this chain)</title>
+    <link>https://dev.to/caligexmomentumlab/n8n-template-webhook-ai-reply-log-to-google-sheets-stop-rebuilding-this-chain-27ef</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/n8n-template-webhook-ai-reply-log-to-google-sheets-stop-rebuilding-this-chain-27ef</guid>
+    <pubDate>Fri, 11 Dec 2026 12:14:45 GMT</pubDate>
+    <category>dev.to</category>
+    <description>I keep seeing the same n8n chain rebuilt project after project: a webhook receives a message, an AI...</description>
+  </item>
+  <item>
+    <title>Buy the template, don't rebuild it: n8n, Next.js, and static HTML for your niche</title>
+    <link>https://dev.to/caligexmomentumlab/buy-the-template-dont-rebuild-it-n8n-nextjs-and-static-html-for-your-niche-2037</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/buy-the-template-dont-rebuild-it-n8n-nextjs-and-static-html-for-your-niche-2037</guid>
+    <pubDate>Thu, 10 Dec 2026 23:13:51 GMT</pubDate>
+    <category>dev.to</category>
+    <description>You're rebuilding the same site for every client Most small businesses need the same five...</description>
   </item>
 </channel>
 </rss>
