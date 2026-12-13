@@ -5,9 +5,25 @@
   <link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link>
   <description>Practical write-ups from CALIGEX on picking a website or automation template, deploying it, importing n8n workflows and licensing work for a client.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 21:45:47 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 21:53:12 GMT</lastBuildDate>
   <atom:link href="https://teamcaligex-eng.github.io/caligex-templates/rss.xml" rel="self" type="application/rss+xml"/>
   <image><url>https://teamcaligex-eng.github.io/caligex-templates/favicon-180.png</url><title>CALIGEX</title><link>https://teamcaligex-eng.github.io/caligex-templates/blog/index.html</link></image>
+  <item>
+    <title>How to build an n8n workflow that turns a booking form into a Google Calendar event and a confirmation email</title>
+    <link>https://dev.to/caligexmomentumlab/how-to-build-an-n8n-workflow-that-turns-a-booking-form-into-a-google-calendar-event-and-a-35nk</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/how-to-build-an-n8n-workflow-that-turns-a-booking-form-into-a-google-calendar-event-and-a-35nk</guid>
+    <pubDate>Sun, 13 Dec 2026 21:52:47 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;The booking form works. The email arrives. And then somebody has to open the calendar, find a free slot, create the event, copy the address into a confirmation email, and hope nobody booked the same time five minutes earlier.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is the chain that does it in one pass.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; The chain in one line &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;Webhook -&amp;amp;gt; validate fields -&amp;amp;gt; Google Calenda</description>
+  </item>
+  <item>
+    <title>How to build an n8n workflow that reads an RSS feed, summarises it with AI, and posts a daily digest to Slack</title>
+    <link>https://dev.to/caligexmomentumlab/how-to-build-an-n8n-workflow-that-reads-an-rss-feed-summarises-it-with-ai-and-posts-a-daily-38ah</link>
+    <guid isPermaLink="true">https://dev.to/caligexmomentumlab/how-to-build-an-n8n-workflow-that-reads-an-rss-feed-summarises-it-with-ai-and-posts-a-daily-38ah</guid>
+    <pubDate>Sun, 13 Dec 2026 21:52:24 GMT</pubDate>
+    <category>dev.to</category>
+    <description>&amp;lt;p&amp;gt;Reading twenty newsletters is a fine hobby until it is twenty publishers, every morning, before you open your laptop. The fix is not a better reader - it is a small chain that does the summarising and hands you the short version.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is that chain, node by node.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; The chain in one line &amp;lt;/h2&amp;gt; &amp;lt;p&amp;gt;Schedule Trigger -&amp;amp;gt; RSS Feed Read -&amp;amp;gt; Limit -&amp;amp;g</description>
+  </item>
   <item>
     <title>How to stop duplicate leads in n8n: validate, de-duplicate, score, and notify Slack in one chain</title>
     <link>https://dev.to/caligexmomentumlab/how-to-stop-duplicate-leads-in-n8n-validate-de-duplicate-score-and-notify-slack-in-one-chain-38bi</link>
@@ -94,7 +110,7 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/a-10-home-services-lead-capture-site-what-the-html-template-actually-ships-551p</guid>
     <pubDate>Sun, 13 Dec 2026 09:11:51 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Plumbers, electricians, roofers and HVAC companies all ask for the same thing: a website where a stranger can describe the job and get a callback. The site is not the hard part. The hard part is that most &quot;cheap website&quot; products stop at a page that looks the part and quietly does nothing.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $10 Home Services Lead Capture Website Template ships, and exactly where it </description>
+    <description>Plumbers, electricians, roofers and HVAC companies all ask for the same thing: a website where a...</description>
   </item>
   <item>
     <title>The 15-minute acceptance test for a website template</title>
@@ -110,7 +126,7 @@
     <guid isPermaLink="true">https://dev.to/caligexmomentumlab/what-a-20-n8n-lead-capture-pack-actually-automates-and-what-it-does-not-43j1</guid>
     <pubDate>Sat, 12 Dec 2026 20:04:56 GMT</pubDate>
     <category>dev.to</category>
-    <description>&amp;lt;p&amp;gt;Most &quot;lead capture&quot; listings stop at the form. The form is the cheap part - what happens to the enquiry afterwards is where the money and the hours go.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Here is exactly what the $20 Accounting Firm Lead Capture n8n automation pack does, and exactly where it stops.&amp;lt;/p&amp;gt; &amp;lt;h2&amp;gt; What you get &amp;lt;/h2&amp;gt; &amp;lt;div class=&quot;table-wrapper-paragraph&quot;&amp;gt;&amp;lt;table&amp;gt; &amp;lt;thead&amp;gt; &amp;lt;tr&amp;gt; </description>
+    <description>Most &quot;lead capture&quot; listings stop at the form. The form is the cheap part - what happens to the...</description>
   </item>
   <item>
     <title>$10 restaurant storefront template: what you get, and what you still need to run it</title>
