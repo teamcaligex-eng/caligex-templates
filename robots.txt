@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://teamcaligex-eng.github.io/caligex-templates/sitemap.xml
+Sitemap: https://teamcaligex-eng.github.io/caligex-templates/sitemap-guides.xml
